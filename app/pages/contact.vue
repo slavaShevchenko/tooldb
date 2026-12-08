@@ -3,13 +3,12 @@
     <LayoutSection
       heading-tag="h1"
       title="Contact Us"
-      description="Have questions, feedback, or interested in listing your product on ToolDB? We'd love to hear from you."
+      description="Have questions or feedback about ToolDB? We'd love to hear from you."
     >
       <div class="contact__content">
         <p class="contact__intro">
-          The best way to reach us is via email. Whether you want to request
-          a paid listing for your product, report outdated information, or
-          discuss a partnership, we'd love to hear from you.
+          The best way to reach us is via email. Whether you want to report
+          outdated information or share feedback, we'd love to hear from you.
         </p>
 
         <div class="contact__email-box">
@@ -27,34 +26,11 @@
 
         <ul class="contact__list">
           <li>
-            <strong>🚀 Paid Listings — €50 One-Time</strong>
-            <p>
-              Want your product featured on ToolDB? For a one-time payment of €50,
-              you can request a lifetime listing in our catalog and featured
-              placement on our homepage.
-            </p>
-            <p>
-              There are no recurring listing fees. All listings are subject to
-              editorial review and must meet our quality standards. Featured
-              placement is promotional and does not guarantee specific traffic
-              or business results.
-            </p>
-            <p>
-              Interested? Email us with your product name, website, and a short
-              description of your tool to get started.
-            </p>
-          </li>
-
-          <li>
-            <strong>🔍 Organic Inclusion</strong>
+            <strong>🔍 How tools are added</strong>
             <p>
               We independently research and discover promising software and AI
               tools for our catalog. As products grow in popularity and recognition,
-              our editorial team may discover and add them organically.
-            </p>
-            <p>
-              Want to ensure your product gets considered without waiting?
-              You can request a paid listing instead.
+              our editorial team may discover and add them.
             </p>
           </li>
 
@@ -63,15 +39,6 @@
             <p>
               Found incorrect pricing, a broken link, or outdated features?
               Let us know so we can keep our directory accurate and useful.
-            </p>
-          </li>
-
-          <li>
-            <strong>🤝 Partnerships & Advertising</strong>
-            <p>
-              Interested in affiliate partnerships, sponsorships, or other
-              advertising opportunities? We're open to mutually beneficial
-              collaborations.
             </p>
           </li>
 
@@ -101,7 +68,7 @@ definePageMeta({
 
 useSeo({
   title: 'Contact Us - ToolDB',
-  description: 'Contact ToolDB to request a paid software listing for €50, report outdated information, or discuss partnerships and advertising.',
+  description: 'Contact ToolDB to report outdated information, share feedback, or ask a question about the catalog.',
   canonical: 'https://tooldb.org/contact',
 })
 </script>

@@ -45,53 +45,10 @@
           <p>
             We maintain strict editorial independence. Affiliate relationships
             do not influence which tools we include, how we describe them or
-            what we recommend. Paid listings are subject to the same
-            quality standards as other listings. Payment does not guarantee
-            a positive review or a higher position in organic search results.
-            You can learn more about our business model on our
+            what we recommend. You can learn more about our business model on our
             <NuxtLink :to="routes.affiliateDisclosure()">
               affiliate disclosure page
             </NuxtLink>.
-          </p>
-        </section>
-
-        <section>
-          <h2>Paid Listings</h2>
-          <p>
-            Want to give your product more visibility? For a one-time payment
-            of €50, you can request a lifetime listing in the ToolDB catalog
-            and featured placement on our homepage.
-          </p>
-
-          <ul class="paid-listing__features">
-            <li>
-              <strong>Lifetime catalog listing</strong>
-              — your tool remains in our catalog without recurring listing fees,
-              provided it continues to meet our editorial standards.
-            </li>
-            <li>
-              <strong>Featured placement on the homepage</strong>
-              — additional visibility for your product in our featured section.
-            </li>
-            <li>
-              <strong>One-time payment</strong>
-              — €50, with no recurring listing fees.
-            </li>
-          </ul>
-
-          <p>
-            Every submission is reviewed before publication. Payment does not
-            guarantee acceptance, rankings in organic search results or specific
-            traffic and business results. Featured placements are promotional
-            and may be labeled accordingly.
-          </p>
-
-          <p>
-            Interested? Visit our
-            <NuxtLink :to="routes.contact()">
-              contact page
-            </NuxtLink>
-            and select the subject of paid listings to get started.
           </p>
         </section>
 
@@ -106,19 +63,13 @@
           <p>
             As new products gain popularity and recognition, they may be
             discovered and added to ToolDB through our editorial research.
-            Companies that want to secure a listing can request paid placement
-            through our
-            <NuxtLink :to="routes.contact()">
-              contact page
-            </NuxtLink>.
           </p>
         </section>
 
         <section>
           <h2>Contact</h2>
           <p>
-            Have questions, feedback, or interested in a paid listing?
-            Visit our
+            Have questions or feedback? Visit our
             <NuxtLink :to="routes.contact()">
               contact page
             </NuxtLink>
@@ -169,7 +120,7 @@
         </section>
 
         <p class="about-page__updated">
-          Last updated: October 22, 2026
+          Last updated: December 8, 2026
         </p>
       </div>
     </LayoutSection>
@@ -223,21 +174,6 @@ p {
 a {
   color: var(--color-primary);
   font-weight: var(--font-weight-semibold);
-}
-
-.paid-listing__features {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-0-5);
-  margin: var(--space-1) 0;
-  padding-left: var(--space-2);
-
-  color: var(--color-text-secondary);
-  line-height: 1.7;
-}
-
-.paid-listing__features strong {
-  color: var(--color-text);
 }
 
 .about-page__updated {

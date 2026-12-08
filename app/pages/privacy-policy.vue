@@ -26,16 +26,9 @@
             technologies.
           </p>
           <p>
-            If you contact us, inquire about a paid listing or partnership,
-            we may collect your email address, name, company name, product
-            website, message and any other information you choose to provide.
-          </p>
-          <p>
-            If you purchase a paid listing, we may also retain relevant
-            correspondence and basic transaction records, such as the amount
-            paid, payment date and payment status, for administration,
-            accounting and legal compliance. Payments are arranged manually.
-            We do not ask you to send payment card details by email.
+            If you contact us, we may collect your email address, name,
+            company name, product website, message and any other information
+            you choose to provide.
           </p>
         </section>
 
@@ -43,9 +36,9 @@
           <h2>How we use information</h2>
           <p>
             We use information to operate and maintain ToolDB, improve the
-            catalog, understand website usage, respond to inquiries, manage
-            paid listings and partnerships, update tool information, prevent
-            abuse, and protect the security and reliability of the website.
+            catalog, understand website usage, respond to inquiries, update
+            tool information, prevent abuse, and protect the security and
+            reliability of the website.
           </p>
           <p>
             We may also process relevant records to meet legal obligations,
@@ -116,14 +109,13 @@
           <p>
             We retain personal information only for as long as reasonably
             necessary for the purposes described in this policy, including
-            responding to inquiries, managing listings and meeting legal
-            obligations.
+            responding to inquiries and meeting legal obligations.
           </p>
           <p>
-            Accounting and transaction records may need to be retained for
-            periods prescribed by applicable law. Retention periods for
-            analytics information may also depend on the settings of the
-            relevant analytics services.
+            Retention periods for analytics information may depend on the
+            settings of the relevant analytics services. Where applicable
+            law requires records to be kept for a fixed period, we follow
+            those requirements.
           </p>
           <p>
             We use reasonable technical and organizational safeguards to
@@ -190,7 +182,7 @@
         </section>
 
         <p class="privacy-page__updated">
-          Last updated: October 22, 2026
+          Last updated: December 8, 2026
         </p>
       </div>
     </LayoutSection>

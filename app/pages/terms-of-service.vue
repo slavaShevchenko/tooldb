@@ -37,69 +37,6 @@
         </section>
 
         <section>
-          <h2>Paid Listings and Featured Placement</h2>
-          <p>
-            The standard offer is a one-time payment of €50 for companies
-            requesting a lifetime listing in the ToolDB catalog and featured
-            placement on the homepage.
-          </p>
-          <p>
-            All submissions are subject to editorial review. Payment does
-            not guarantee acceptance. ToolDB may reject a submission if
-            the product does not meet our quality standards, contains
-            misleading claims, is unavailable, or raises legal, security
-            or other legitimate concerns.
-          </p>
-          <p>
-            A lifetime listing means that no recurring listing fee is
-            required. It does not mean that a listing can never be removed.
-            ToolDB may update, suspend or remove a listing if the product
-            becomes unavailable, materially misrepresents its features,
-            violates applicable law, or no longer meets our editorial
-            standards.
-          </p>
-          <p>
-            Featured placement is promotional. The €50 fee does not guarantee
-            a permanent homepage position, a specific position in organic
-            search results, a particular number of visitors, sales,
-            conversions or other business results.
-          </p>
-          <p>
-            Paid placements may be labeled as sponsored or featured content.
-            Payment does not entitle a provider to a positive review,
-            a particular editorial rating, or control over ToolDB's
-            independent editorial assessments.
-          </p>
-        </section>
-
-        <section>
-          <h2>Payment and Refunds</h2>
-          <p>
-            Payment arrangements for paid listings are handled manually
-            through communication with ToolDB. The applicable price and
-            payment instructions will be confirmed before payment is made.
-          </p>
-          <p>
-            A listing will be published after the product has passed
-            editorial review, been approved by ToolDB, and the agreed
-            payment has been received. ToolDB may request additional
-            information before making a decision.
-          </p>
-          <p>
-            If a submission is rejected before publication, any payment
-            already received for that submission will be refunded.
-            If a listing has already been published, contact us if you
-            believe you are entitled to a refund. Refunds and any
-            applicable cancellation rights are subject to the agreement
-            with the customer and applicable law.
-          </p>
-          <p>
-            Nothing in these terms excludes or limits any mandatory
-            consumer rights that apply under applicable law.
-          </p>
-        </section>
-
-        <section>
           <h2>Affiliate Links and Third-Party Websites</h2>
           <p>
             ToolDB may link to third-party websites, products or services.
@@ -129,19 +66,6 @@
             redistribute or commercially reuse substantial parts of the
             website without permission, except where permitted by applicable
             law.
-          </p>
-          <p>
-            By submitting product descriptions, logos, images or other
-            materials for a listing, you confirm that you have the necessary
-            rights or permissions to provide those materials and grant ToolDB
-            a non-exclusive, royalty-free license to use, reproduce, display
-            and adapt them as reasonably necessary to review, publish,
-            promote and maintain the listing.
-          </p>
-          <p>
-            You remain responsible for the accuracy of the materials you
-            submit and must promptly notify us if you no longer have the
-            right to authorize their use.
           </p>
         </section>
 
@@ -216,8 +140,8 @@
         <section>
           <h2>Contact</h2>
           <p>
-            If you have questions about these Terms of Service, paid
-            listings or other matters, please visit our
+            If you have questions about these Terms of Service or other
+            matters, please visit our
             <NuxtLink :to="routes.contact()">
               contact page
             </NuxtLink>.
@@ -225,7 +149,7 @@
         </section>
 
         <p class="terms-page__updated">
-          Last updated: October 22, 2026
+          Last updated: December 8, 2026
         </p>
       </div>
     </LayoutSection>
