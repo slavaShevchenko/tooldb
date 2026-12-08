@@ -40,10 +40,11 @@ export function useBreadcrumbs() {
     }
 
     if (path.startsWith('/tools')) {
-      items.push({
-        label: 'Tools',
-        to: '/tools',
-      })
+      // Каталог /tools отключён — крошка «Tools» убрана, остаётся Home > Название инструмента.
+      // items.push({
+      //   label: 'Tools',
+      //   to: '/tools',
+      // })
 
       const slug = route.params.slug as string | undefined
 

@@ -29,7 +29,8 @@ useSoftwareApplicationJsonLd(tool.value, aggregate)
 
 useBreadcrumbJsonLd([
   { name: 'Home', url: '/' },
-  { name: 'Tools', url: '/tools' },
+  // Каталог /tools отключён — крошка ведёт на несуществующую страницу.
+  // { name: 'Tools', url: '/tools' },
   { name: tool.value.name, url: `/tools/${tool.value.slug}` },
 ])
 

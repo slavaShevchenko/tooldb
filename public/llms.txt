@@ -29,7 +29,6 @@ Each software page may include:
 ## Core Pages
 
 - [Home](https://tooldb.org/): Browse featured software, categories, and recently added tools.
-- [All Tools](https://tooldb.org/tools): Complete catalog of 190+ digital tools.
 - [Categories](https://tooldb.org/categories): Explore software by category.
 - [Alternatives](https://tooldb.org/alternatives): Curated alternatives to popular software.
 - [Comparisons](https://tooldb.org/comparisons): In-depth head-to-head comparisons of competing tools.

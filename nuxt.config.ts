@@ -1,6 +1,13 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
 
+  // Каталог /tools отключён: маршрут не создаётся, /tools отдаёт 404.
+  // Страницы инструментов /tools/:slug продолжают работать.
+  // Вернуть каталог — удалить эту строку из ignore.
+  ignore: [
+    'app/pages/tools/index.vue',
+  ],
+
   devtools: {
     enabled: true,
   },

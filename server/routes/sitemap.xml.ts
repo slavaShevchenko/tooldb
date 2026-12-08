@@ -42,7 +42,8 @@ export default defineEventHandler(() => {
 
   const staticUrls: SitemapUrl[] = [
     { loc: routes.home(), changefreq: 'daily', priority: '1.0', lastmod: generatedAt },
-    { loc: routes.tools(), changefreq: 'daily', priority: '0.9', lastmod: generatedAt },
+    // Каталог /tools отключён — URL больше не публикуется в sitemap.
+    // { loc: routes.tools(), changefreq: 'daily', priority: '0.9', lastmod: generatedAt },
     { loc: routes.categories(), changefreq: 'daily', priority: '0.9', lastmod: generatedAt },
     { loc: routes.alternatives(), changefreq: 'weekly', priority: '0.8', lastmod: generatedAt },
     { loc: routes.blog(), changefreq: 'weekly', priority: '0.7', lastmod: generatedAt },

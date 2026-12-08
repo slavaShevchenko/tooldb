@@ -1,10 +1,11 @@
 import { routes } from './routes'
 
 export const navigation = [
-  {
-    label: 'Tools',
-    to: routes.tools(),
-  },
+  // Каталог /tools отключён — пункт убран из хедера и футера.
+  // {
+  //   label: 'Tools',
+  //   to: routes.tools(),
+  // },
   {
     label: 'Categories',
     to: routes.categories(),

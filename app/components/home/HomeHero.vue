@@ -28,7 +28,6 @@
         /> -->
         <LazyHomeTrendingTools
           title="Trending Tools"
-          :link="routes.tools()"
           :tools="trendingTools"
         />
       </aside>
@@ -37,7 +36,8 @@
 </template>
 
 <script setup lang="ts">
-import { routes } from '~/constants/routes'
+// Каталог /tools отключён — ссылка «View all» убрана, routes.tools() больше не нужен.
+// import { routes } from '~/constants/routes'
 
 const { trendingTools } = useTools()
 </script>

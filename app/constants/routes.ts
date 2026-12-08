@@ -1,7 +1,8 @@
 export const routes = {
   home: () => '/',
 
-  tools: () => '/tools',
+  // Каталог /tools отключён (nuxt.config.ts -> ignore). Для страницы инструмента — routes.tool().
+  // tools: () => '/tools',
 
   tool: (slug: string) => `/tools/${slug}`,
 

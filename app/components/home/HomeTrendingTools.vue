@@ -6,6 +6,7 @@
       </h2>
 
       <NuxtLink
+        v-if="link"
         :to="link"
         class="trending__link"
       >
@@ -30,7 +31,7 @@ import type { Tool } from '~/types/tool'
 
 defineProps<{
   title: string
-  link: RouteLocationRaw
+  link?: RouteLocationRaw
   tools: Tool[]
 }>()
 </script>
