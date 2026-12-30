@@ -272,6 +272,11 @@ export const activecampaignVsMailchimpVsKlaviyoVsKit: ComparisonPageData = {
 
   verdict: {
     title: 'Which one should you choose?',
+    furtherReading: {
+      intro: 'If you have a large list but send only a few campaigns a year, compare the cost of paying per send with the cost of a monthly subscription. See',
+      href: 'https://www.sequenzy.com/blog/best-pay-per-email-platforms',
+      label: 'Sequenzy’s guide to pay-per-email platforms',
+    },
     description: 'Choose ActiveCampaign if you run complex customer journeys requiring sophisticated automation with conditional splits, goal tracking, and multi-path sequences — ideal for B2B companies, SaaS businesses, agencies, and any team where automation depth drives revenue. Choose Mailchimp if you want the most polished drag-and-drop editor with extensive templates and brand recognition stakeholders trust — ideal for small businesses and general-purpose marketers wanting an all-in-one platform. Choose Klaviyo if you run an e-commerce brand where email and SMS are direct revenue channels with deep Shopify or WooCommerce integration — ideal for DTC brands, Shopify stores, and any business where purchase-behavior segmentation drives results. Choose Kit if you are a creator, blogger, podcaster, or newsletter writer monetizing an audience with text-first emails and tag-based segmentation. If your business spans multiple email use cases — for example, an e-commerce brand with a content-driven blog — the mature answer is often two platforms in parallel: Klaviyo for the store and Kit or ActiveCampaign for the content audience.',
   },
 }

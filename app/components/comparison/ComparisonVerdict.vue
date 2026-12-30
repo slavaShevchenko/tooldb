@@ -16,6 +16,14 @@
       {{ comparison.verdict.description }}
     </p>
 
+    <p
+      v-if="comparison.verdict.furtherReading"
+      class="verdict-description"
+    >
+      {{ comparison.verdict.furtherReading.intro }}
+      <a :href="comparison.verdict.furtherReading.href">{{ comparison.verdict.furtherReading.label }}</a>.
+    </p>
+
     <BaseButton
       :to="routes.comparisons()"
       variant="primary"
@@ -80,6 +88,10 @@ defineProps<{
   font-size: var(--font-size-lg);
   line-height: 1.6;
   opacity: 0.95;
+
+  a {
+    text-decoration: underline;
+  }
 }
 
 @media (max-width: 767px) {

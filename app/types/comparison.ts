@@ -49,7 +49,13 @@ export interface ComparisonPage {
   differences: ComparisonDifferences
   prosAndCons: ComparisonProsAndCons[]
   textOverall: ComparisonBigTextBlock
-  verdict: ComparisonTextBlock
+  verdict: ComparisonTextBlock & {
+    furtherReading?: {
+      intro: string
+      href: string
+      label: string
+    }
+  }
 }
 
 export type ComparisonPageData = Omit<ComparisonPage, 'id'>
