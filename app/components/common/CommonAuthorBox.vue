@@ -8,24 +8,17 @@
       height="100"
     >
     <div class="author-box__info">
-      <span class="author-box__label">Reviewed by</span>
+      <span class="author-box__label">ToolDB creator</span>
       <NuxtLink
         to="/about"
         class="author-box__name"
       >
         Slava Shevchenko
       </NuxtLink>
-      <span class="author-box__bio">Frontend developer · Updated {{ formattedDate }}</span>
+      <span class="author-box__bio">Frontend developer</span>
     </div>
   </div>
 </template>
-
-<script setup lang="ts">
-const formattedDate = computed(() => {
-  const now = new Date()
-  return now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' })
-})
-</script>
 
 <style scoped lang="scss">
 .author-box {
@@ -72,6 +65,6 @@ const formattedDate = computed(() => {
 .author-box__bio {
   font-size: var(--font-size-xs);
   color: var(--color-text-secondary);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 </style>

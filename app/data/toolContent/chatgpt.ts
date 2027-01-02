@@ -1,35 +1,23 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const chatgptContent: ToolContent = {
-  overview: `ChatGPT by OpenAI has become the default AI assistant for millions of users worldwide, evolving from a simple chatbot into a comprehensive multimodal AI platform. Launched in November 2022, ChatGPT popularized large language models for everyday users and continues leading the space with regular upgrades to GPT-4o, GPT-4o mini, and advanced reasoning models like o1 and o3. Its combination of conversational fluency, broad capabilities, and accessible pricing makes it the go-to AI tool for general-purpose assistance.
+  overview: `A customer announcement sounds like an easy writing assignment until the first draft promises a delivery date nobody approved. Give ChatGPT the release notes, the audience and the few details that are settled. Ask it to list missing facts before writing the announcement. That first list may be more useful to the project owner than the copy.
 
-ChatGPT's conversational interface remains its core value proposition. Users engage in natural multi-turn conversations, asking follow-up questions, refining requests, and building context over extended interactions. The platform remembers conversation history within threads, allowing users to iterate on ideas without repeating context. This conversational approach makes AI accessible to non-technical users who wouldn't use APIs or command-line tools.
+A conversation gives you room to change one decision at a time. Ask for a shorter version for the app, then an email that explains what existing customers have to do. Compare the dates and commitments in both. A change in tone should leave the substance intact.
 
-The multimodal capabilities represent ChatGPT's evolution beyond text. Users can upload images for analysis, speak through voice mode for hands-free interaction, generate images via integrated DALL-E, analyze documents and spreadsheets, process video content, and execute code in a sandboxed environment. This unified interface eliminates the need for separate specialized tools — one conversation can handle research, writing, coding, data analysis, and creative tasks.
+## Working through a spreadsheet
 
-GPT-4o serves as the default model for most ChatGPT Plus users, offering balanced performance across text, vision, and voice. It processes inputs significantly faster than previous models while maintaining high-quality outputs. The "o" stands for "omni," reflecting its multimodal nature. GPT-4o mini provides a faster, cheaper alternative for simpler tasks while maintaining strong performance.
+For a different kind of task, try a small CSV of support requests. Give each row a ticket ID, an opening date, a category and a resolution date. ChatGPT can use Python to analyze the file and plot the results. Explain how your team counts tickets before asking for a chart.
 
-Advanced reasoning models represent OpenAI's frontier capabilities. The o1 and o3 models (and their variants) use extended "thinking" processes before responding, solving complex math problems, logical puzzles, coding challenges, and scientific questions with step-by-step reasoning. These models trade speed for accuracy, making them ideal for difficult problems where correctness matters more than response time. They represent the cutting edge of AI reasoning capability.
+Suppose a customer reopened an old ticket twice. Counting rows, unique ticket IDs and new requests may give three different totals. Ask to see the calculation and compare it with a handful of records you can check yourself. A chart with a smooth upward line can hide a change in how the data was recorded.
 
-Canvas transforms ChatGPT from a chat interface into a collaborative workspace. Users working on writing projects or code can switch to Canvas mode, which displays content in a dedicated editor alongside the conversation. AI suggestions appear as tracked changes or annotations that users can accept, reject, or modify. This interface works better than chat for iterative editing, long-form writing, and code development where seeing the full context matters.
+## What to keep after the conversation
 
-GPTs represent ChatGPT's ecosystem expansion. Custom GPTs are specialized versions of ChatGPT with specific instructions, knowledge bases, and capabilities. Users can create their own GPTs for specific tasks (legal research, data analysis, writing coaching) or access millions created by the community. The GPT Store functions as a marketplace where creators can distribute and monetize their specialized assistants. This ecosystem turns ChatGPT into a platform rather than just a product.
+Save the original brief, any useful calculation and the version a colleague approved. If the same report is due next month, turn the counting rules into a short set of instructions and try them against a file with a known result.
 
-Web search integration keeps ChatGPT current with real-time information. Unlike models limited to training data cutoff dates, ChatGPT can browse the internet to find recent news, stock prices, sports scores, local business information, and emerging topics. This capability matters for users needing up-to-date information rather than historical knowledge. Search results include citations that users can verify.
-
-Advanced Data Analysis (formerly Code Interpreter) provides computational capabilities within ChatGPT. Users can upload data files (CSV, Excel, JSON) and ask ChatGPT to analyze, visualize, and derive insights. The platform executes Python code in a sandboxed environment, creating charts, calculating statistics, performing data transformations, and generating reports. This capability turns ChatGPT into a lightweight data science assistant.
-
-Voice mode offers hands-free interaction for situations where typing is inconvenient. Users converse with ChatGPT through natural voice exchanges, asking questions and receiving spoken responses. Advanced voice mode supports multiple voices, languages, and conversational styles. This interface works well while driving, cooking, exercising, or multitasking. Real-time voice conversations feel more natural than text-based exchanges.
-
-Vision capabilities allow ChatGPT to analyze images users upload. Users can ask questions about photos, extract text from images, identify objects, understand charts and graphs, analyze design layouts, and troubleshoot visual problems. A programmer can screenshot an error message and ask ChatGPT to explain it. A designer can share mockups and request critique. A researcher can upload charts and ask for interpretation.
-
-ChatGPT's pricing strategy balances accessibility with premium features. The free tier provides basic access to GPT-4o mini and limited GPT-4o usage, making AI available to everyone. Plus at $20/month unlocks GPT-4o, DALL-E, advanced voice, and higher usage limits — the sweet spot for most serious users. Pro at $200/month provides unlimited access to the most advanced models, priority compute during peak times, and early access to new features — targeting power users and professionals whose time is valuable.
-
-Enterprise and Team plans serve organizations with additional security, administration, and compliance features. These plans include workspace management, usage analytics, SSO integration, and higher security standards. Pricing is custom based on organization size and requirements. Enterprise adoption has accelerated as companies recognize ChatGPT's utility for knowledge work.
-
-ChatGPT's limitations center on accuracy and reliability for specialized tasks. While generally knowledgeable, ChatGPT can "hallucinate" — confidently stating incorrect information, especially about obscure topics or recent events. It can produce plausible-sounding but factually wrong responses. Users must verify important claims through external sources. The platform works best as a starting point for research rather than an authoritative reference.
-
-For users evaluating ChatGPT, the platform fits anyone needing a versatile AI assistant for general-purpose tasks. It fits professionals wanting quick answers, writing assistance, code help, and research support. It fits students seeking learning assistance and explanation. It fits creative professionals brainstorming ideas. It fits knowledge workers handling email, documents, and data. Users with highly specialized needs (advanced mathematics, scientific research, professional legal/medical advice) should supplement ChatGPT with specialized tools and expert review.
-
-ChatGPT's dominant position reflects its combination of capability, accessibility, and continuous improvement. Regular updates add new features, improve model quality, and expand capabilities. The platform's network effects — millions of users creating custom GPTs, sharing prompts, building integrations — create ecosystem lock-in. As AI capability continues advancing, ChatGPT's position as the default AI assistant strengthens with each improvement cycle.`
+For a recurring report with fixed rules, a spreadsheet formula or a small script may be easier to maintain. ChatGPT is particularly useful while the question is still changing and you are deciding which calculation belongs in that report.`,
+  sources: [
+    { label: 'Analyzing uploaded data', url: 'https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt' },
+    { label: 'ChatGPT website', url: 'https://chatgpt.com/overview/' },
+  ],
 }

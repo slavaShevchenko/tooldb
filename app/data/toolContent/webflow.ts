@@ -1,15 +1,30 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const webflowContent: ToolContent = {
-  overview: `Webflow is one of the leading no-code website builders and visual development platforms that allows designers, marketers, startups, and businesses to create professional websites without writing traditional front-end code. Combining a powerful visual editor, integrated CMS, responsive design tools, hosting, and ecommerce functionality, Webflow has become a popular alternative to platforms like WordPress, Wix, Squarespace, and custom-coded websites.
+  overview: `Webflow gives a designer control over the structure and styling of a website in a visual editor. The decisions still resemble front-end development. An element sits inside a parent, classes carry styles across pages, and a layout that looks balanced on a wide monitor can fall apart as a column narrows. Someone comfortable with spacing, flex layouts and responsive type will get more out of it than someone expecting to choose a theme and replace a logo.
 
-Unlike many traditional website builders, Webflow gives users precise control over HTML structure, CSS styling, animations, layouts, and interactions while still providing an intuitive drag-and-drop experience. Designers can build pixel-perfect landing pages, business websites, blogs, portfolios, marketing websites, and online stores without relying on developers for every change. For teams that need additional flexibility, developers can extend projects using custom code, APIs, integrations, and third-party services.
+## Where the CMS saves work
 
-One of Webflow's biggest advantages is its built-in content management system. Editors can easily publish articles, update product pages, manage dynamic collections, and collaborate with content teams without affecting the site's design. Combined with fast cloud hosting, automatic SSL, backups, and global CDN delivery, the platform provides an all-in-one solution for launching and maintaining modern websites.
+A studio publishing a new case study each month can define the project layout once. An editor fills in the client, outcome and images for each new entry. Changes to the shared template carry across the archive.
 
-Webflow also places a strong emphasis on SEO. Users can customize page titles, meta descriptions, canonical URLs, Open Graph data, redirects, structured page hierarchy, alt attributes, clean semantic HTML, XML sitemaps, and robots settings directly from the interface. This makes it easier to build search engine friendly websites without installing multiple plugins or configuring a separate CMS.
+List the exceptions before you design it. If one project has a video, another has a photo grid and several have no images, a single rigid layout can leave editors working around the design. Try those entries first.
 
-Although Webflow offers a wide range of advanced capabilities, new users may experience a steeper learning curve compared to simpler website builders. However, that additional flexibility is one of the reasons why freelancers, agencies, SaaS companies, and growing businesses increasingly choose Webflow for professional web projects.
+In Webflow’s terms, a Collection holds the records and a Collection page supplies their shared design. A quote, for instance, might have fields for the words, the person and their role. Conditional visibility lets the designer hide the surrounding section when the quote is missing. Put the heading, decorative marks and spacing inside that section too. Otherwise the empty page may still announce a testimonial that nobody supplied.
 
-Overall, Webflow is an excellent choice for anyone looking to build modern, responsive, SEO-friendly websites with the speed of a no-code platform and the flexibility of professional front-end development. Whether you're creating a personal portfolio, a company website, a marketing landing page, or a scalable content-driven platform, Webflow provides a powerful balance between visual design, performance, customization, and long-term maintainability.`
+## The work behind a polished handoff
+
+Imagine giving a restaurant manager a page of seasonal dishes. They need to replace a photograph, change a price and mark a dish unavailable before the lunch service. They probably have no interest in editing a grid or a breakpoint. Build a sample entry with a long name and a portrait photo and let them enter the next dish themselves. If the photo crop cuts off the food, fix the image rules or give the editor a clear crop to prepare.
+
+The shared design is a strength until every entry needs a unique arrangement. A publication with a distinctive layout for each long essay may want several reusable components or a different editorial workflow. Count the number of exceptions before committing the archive to a single content model.
+
+## Hosting and future changes
+
+Webflow distinguishes the plan for an individual site from the Workspace used to organize work and collaboration. A freelancer may pay for tools used across several projects while each client pays separately to publish a site on a custom domain. Work out who owns the site, who owns the domain and who receives renewal notices before launch.
+
+For a site with a live catalog, check the CMS allowance, forms, bandwidth and the permissions required by the people who will publish. If you expect to move later, ask what you can export and how dynamic pages, form processing and editorial access would be rebuilt elsewhere. A copy of the visual layout is only one part of a working website.`,
+  sources: [
+    { label: 'Webflow website', url: 'https://webflow.com/pricing' },
+    { label: 'Webflow CMS templates', url: 'https://help.webflow.com/hc/en-us/articles/33961277976467-Structure-and-style-Collection-pages' },
+    { label: 'Conditional content in Webflow', url: 'https://help.webflow.com/hc/en-us/articles/33961320868115-Conditionals' },
+  ],
 }

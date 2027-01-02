@@ -1,9 +1,9 @@
 <template>
-  <LayoutSection title="Key Features">
-    <div class="tool-features__grid">
+  <LayoutSection v-if="tool.features?.length" title="Key features">
+    <div class="features">
       <ToolFeatureCard
         v-for="feature in tool.features"
-        :key="feature.id"
+        :key="feature.title"
         :icon="feature.icon"
         :title="feature.title"
         :description="feature.description"
@@ -15,13 +15,13 @@
 <script setup lang="ts">
 import type { Tool } from '~/types/tool'
 
-defineProps<{
-  tool: Tool
-}>()
+defineProps<{ tool: Tool }>()
 </script>
 
 <style scoped lang="scss">
-.feature-card + .feature-card {
-  margin-top: var(--space-1);
+.features {
+  display: grid;
+  gap: var(--space-0-75);
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
 }
 </style>

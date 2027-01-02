@@ -49,12 +49,6 @@ useSeo({
   .section:deep() .content {
     flex: 0 0 75%;
   }
-  .section:deep() .content .title {
-    font-size: var(--font-size-3xl);
-  }
-  .section:deep() .content .description {
-    line-height: 1.8;
-  }
 
   .tooldb__grid {
     padding-top: var(--space-3);

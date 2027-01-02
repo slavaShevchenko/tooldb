@@ -1,15 +1,19 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const motionContent: ToolContent = {
-  overview: `Motion is an AI-powered productivity platform that combines calendar management, task tracking, and project planning into a unified system where artificial intelligence handles the scheduling decisions that typically consume significant mental bandwidth. Rather than requiring users to manually decide when to work on each task, Motion's AI analyzes priorities, deadlines, meeting schedules, and available time blocks to automatically construct optimal daily plans. The platform has earned recognition as one of the most innovative productivity tools in the AI era with a 4.4/5 rating across hundreds of reviews.
+  overview: `Give a task a deadline and an honest estimate, then add an urgent meeting in the middle of the proposed work block. Check which lower-priority item moves. A packed schedule is only useful if it shows you what no longer fits.
 
-The core value proposition is eliminating the daily ritual of replanning your schedule. Most professionals spend 15-30 minutes each morning organizing their day — reviewing tasks, checking calendar gaps, deciding what to work on when, adjusting when meetings run long. Motion performs this planning automatically and continuously throughout the day. When a meeting overruns by 20 minutes, Motion instantly reschedules affected tasks to new optimal slots without requiring you to manually shuffle your calendar.
+## How Motion works
 
-The AI scheduling engine considers multiple factors simultaneously: task priority levels, hard deadlines, estimated duration, energy patterns (creative work scheduled for peak focus hours), meeting density (avoiding back-to-back scheduling), and buffer time between commitments. This multi-variable optimization produces schedules that would take humans considerable effort to construct manually. For knowledge workers juggling dozens of tasks across multiple projects, this automated orchestration delivers consistent daily structure without planning overhead.
+Motion places tasks around existing calendar events using details such as priority, duration and deadline. You can also specify how much work belongs in one sitting. Reading a draft might fit into three short gaps. Running a client interview needs one continuous block.
 
-Motion unifies what previously required separate tools — Google Calendar for scheduling, Todoist or Things for tasks, Asana or Monday for projects, Calendly for meeting booking. All data flows between components rather than living in isolated systems. Completing a task updates project progress. Booking a meeting blocks calendar time and surfaces preparation tasks. This integration eliminates context switching and ensures every component reflects current reality.
+## When the first estimate is wrong
 
-The platform serves both individual professionals and teams. Individual plans optimize personal productivity with single-user AI scheduling. Team plans add collaborative features: shared project views, team capacity planning, workload balancing, and coordinated scheduling that finds common availability for group work. Managers gain visibility into team bandwidth without micromanaging daily schedules, while team members retain autonomy over how they execute within AI-suggested time blocks.
+A two-hour proposal can easily turn into a morning of research followed by a short writing session. Split those parts if you need different materials or people for each. A calendar full of precise blocks is only useful when the underlying estimates are realistic.
 
-Pricing offers two tracks: Individual Pro AI at $19/month (annual billing) or $29/month (monthly) for solo professionals, and Team Business AI at $12/user/month (annual) or $19/user/month (monthly) for collaborative teams. A 14-day free trial requires no credit card. For professionals who value their time at more than the subscription cost and struggle with daily planning overhead, Motion typically delivers measurable productivity gains within the first week through eliminated replanning time and optimized daily execution.`
+At the end of a busy day, inspect what moved. If the same important task keeps slipping, the remedy may be a smaller scope or a different deadline.`,
+  sources: [
+    { label: 'How automatic scheduling works', url: 'https://www.usemotion.com/help/time-management/auto-scheduling/reference-auto-scheduling' },
+    { label: 'Motion website', url: 'https://usemotion.com' },
+  ],
 }

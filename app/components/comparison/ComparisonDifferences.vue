@@ -7,10 +7,11 @@
       <table class="differences-table">
         <thead>
           <tr>
-            <th>Feature</th>
+            <th scope="col">Decision point</th>
             <th
               v-for="tool in comparisonTools"
               :key="tool.slug"
+              scope="col"
             >
               {{ tool.name }}
             </th>
@@ -40,6 +41,36 @@
               {{ item.values[tool.slug] }}
             </td>
           </tr>
+          <tr>
+            <td>
+              <div class="feature__cell">
+                <BaseIcon
+                  name="wallet"
+                  :size="18"
+                  color="var(--color-text-secondary)"
+                />
+                <span>Cost considerations</span>
+              </div>
+            </td>
+            <td v-for="tool in comparisonTools" :key="tool.slug">
+              {{ tool.pricingDescription }}
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="feature__cell">
+                <BaseIcon
+                  name="clipboard-check"
+                  :size="18"
+                  color="var(--color-text-secondary)"
+                />
+                <span>What to check</span>
+              </div>
+            </td>
+            <td v-for="tool in comparisonTools" :key="tool.slug">
+              {{ tool.check }}
+            </td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -57,9 +88,6 @@ defineProps<{
 </script>
 
 <style scoped lang="scss">
-::v-deep(.description) {
-  line-height: 1.4;
-}
 .table-wrapper {
   overflow-x: auto;
   border: 1px solid var(--color-border);
@@ -71,7 +99,7 @@ defineProps<{
   min-width: 900px;
   border-collapse: collapse;
   font-size: var(--font-size-sm);
-  line-height: 1.3;
+  line-height: var(--line-height-compact);
 }
 
 .differences-table th,
@@ -85,7 +113,7 @@ defineProps<{
   width: 20%;
   background: var(--color-primary);
   font-weight: var(--font-weight-bold);
-  color: var(--color-surface);
+  color: var(--color-on-primary);
 }
 
 .differences-table tbody tr {

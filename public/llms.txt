@@ -1,37 +1,19 @@
 # ToolDB
 
-> ToolDB is a curated software directory covering 190+ digital tools across AI, productivity, CRM, marketing, analytics, finance, HR, security, web development, e-commerce, and business software. ToolDB helps users discover, compare, and evaluate software by category, platform, pricing model, use case, curated alternatives, and in-depth head-to-head comparisons.
+> ToolDB is a software directory with product profiles, comparisons, alternatives and practical guides.
 
-ToolDB provides independently researched information about software products. Recommendations and comparisons are editorially independent and are not influenced by affiliate partnerships.
+## How to use this directory
 
-## Editorial Policy
+Profiles describe a task, a question to investigate and potential costs. Follow the cited sources for current terms. Some profiles document discontinued services or product name changes.
 
-Recommendations and comparisons are based on independent research.
-
-Affiliate links may be present on some pages, but they do not affect rankings or recommendations.
-
-Information is reviewed regularly, although product features and pricing may change over time.
-
-## Data
-
-Each software page may include:
-
-- Product description
-- Categories
-- Supported platforms
-- Pricing model
-- Key features
-- Use cases
-- Pros and cons
-- Alternatives
-- Official website
+ToolDB uses AI to help draft and edit content. A listing is not evidence of hands-on testing. The directory accepts paid listings, paid links and affiliate commissions.
 
 ## Core Pages
 
 - [Home](https://tooldb.org/): Browse featured software, categories, and recently added tools.
 - [Categories](https://tooldb.org/categories): Explore software by category.
 - [Alternatives](https://tooldb.org/alternatives): Curated alternatives to popular software.
-- [Comparisons](https://tooldb.org/comparisons): In-depth head-to-head comparisons of competing tools.
+- [Comparisons](https://tooldb.org/comparisons): Side-by-side comparisons based on common tasks.
 - [Blog](https://tooldb.org/blog): Practical guides, comparisons, and buying advice.
 
 ## Categories
@@ -112,7 +94,7 @@ ToolDB covers 17 categories:
 
 ### E-commerce & Web Platforms
 
-- [Webflow vs WordPress](https://tooldb.org/comparisons/webflow-vs-wordpress): Visual builder vs open-source CMS.
+- [Webflow vs WordPress for a client website](https://tooldb.org/comparisons/webflow-vs-wordpress): Visual builder vs open-source CMS.
 - [Sellfy vs Shopify vs WooCommerce vs BigCommerce](https://tooldb.org/comparisons/sellfy-vs-shopify-vs-woocommerce-vs-bigcommerce): Four e-commerce platforms compared.
 
 ### Project Management
@@ -123,7 +105,7 @@ ToolDB covers 17 categories:
 ### CRM & Sales Intelligence
 
 - [Pipedrive vs HubSpot vs Salesforce](https://tooldb.org/comparisons/pipedrive-vs-hubspot-vs-salesforce): SMB, mid-market, and enterprise CRM.
-- [Apollo vs ZoomInfo vs LinkedIn Sales Navigator](https://tooldb.org/comparisons/apollo-vs-zoominfo-vs-linkedin-sales-navigator): B2B sales intelligence platforms.
+- [Apollo.io vs ZoomInfo vs LinkedIn Sales Navigator](https://tooldb.org/comparisons/apollo-vs-zoominfo-vs-linkedin-sales-navigator): B2B sales intelligence platforms.
 
 ### Email Marketing
 
@@ -132,13 +114,13 @@ ToolDB covers 17 categories:
 
 ### Design & Media Creation
 
-- [Gamma vs Canva vs PowerPoint vs Beautiful.ai](https://tooldb.org/comparisons/gamma-vs-canva-vs-powerpoint-vs-beautiful-ai): AI-native vs traditional presentation tools.
-- [Descript vs Synthesia vs HeyGen vs Premiere Pro](https://tooldb.org/comparisons/descript-vs-synthesia-vs-heygen-vs-premiere-pro): AI video generation vs professional editing.
-- [ElevenLabs vs Murf vs Lovo AI vs Speechify](https://tooldb.org/comparisons/elevenlabs-vs-murf-vs-lovoai-vs-speechify): AI text-to-speech platforms.
+- [Gamma vs Canva vs Microsoft PowerPoint vs Beautiful.ai](https://tooldb.org/comparisons/gamma-vs-canva-vs-powerpoint-vs-beautiful-ai): AI-native vs traditional presentation tools.
+- [Descript vs Synthesia vs HeyGen vs Adobe Premiere Pro](https://tooldb.org/comparisons/descript-vs-synthesia-vs-heygen-vs-premiere-pro): AI video generation vs professional editing.
+- [ElevenLabs vs Murf AI vs Lovo AI vs Speechify](https://tooldb.org/comparisons/elevenlabs-vs-murf-vs-lovoai-vs-speechify): AI text-to-speech platforms.
 
 ### AI Meeting Assistants
 
-- [Fireflies vs Otter vs Gong vs Fathom](https://tooldb.org/comparisons/fireflies-vs-otter-vs-gong-vs-fathom): AI meeting transcription and conversation intelligence.
+- [Fireflies.ai vs Otter.ai vs Gong vs Fathom](https://tooldb.org/comparisons/fireflies-vs-otter-vs-gong-vs-fathom): AI meeting transcription and conversation intelligence.
 
 ### Accounting & Finance
 
@@ -167,10 +149,10 @@ ToolDB covers 17 categories:
 
 - [Surfer vs Ahrefs vs Semrush vs Moz](https://tooldb.org/comparisons/surfer-vs-ahrefs-vs-semrush-vs-moz): SEO suites compared.
 - [Similarweb vs SpyFu vs SE Ranking vs Ahrefs](https://tooldb.org/comparisons/similarweb-vs-spyfu-vs-seranking-vs-ahrefs): Competitive intelligence and rank tracking.
-- [WooRank vs Seobility vs SISTRIX](https://tooldb.org/comparisons/woorank-vs-seobility-vs-sistrix): SEO audit platforms.
+- [WooRank vs Seobility vs Sistrix](https://tooldb.org/comparisons/woorank-vs-seobility-vs-sistrix): SEO audit platforms.
 - [Raven Tools vs AgencyAnalytics vs AccuRanker](https://tooldb.org/comparisons/raventools-vs-agencyanalytics-vs-accuranker): Agency SEO and reporting tools.
 - [Seobility vs SEO PowerSuite vs Sitebulb](https://tooldb.org/comparisons/seobility-vs-seopowersuite-vs-sitebulb): Technical SEO audit tools.
-- [SISTRIX vs Searchmetrics vs XOVI](https://tooldb.org/comparisons/sistrix-vs-searchmetrics-vs-xovi): Enterprise European SEO platforms.
+- [Sistrix vs Searchmetrics vs XOVI](https://tooldb.org/comparisons/sistrix-vs-searchmetrics-vs-xovi): Enterprise European SEO platforms.
 
 ### Social Media & Monitoring
 
@@ -190,77 +172,59 @@ ToolDB covers 17 categories:
 
 ### Email Marketing
 
-- [Best Email Marketing Tools for Small Business](https://tooldb.org/blog/best-email-marketing-tools-for-small-business)
-- [Mailchimp Alternatives Worth Switching To](https://tooldb.org/blog/mailchimp-alternatives-worth-switching-to)
-- [Best Business Email Marketing Platforms](https://tooldb.org/blog/best-business-email-marketing-platforms)
+- [Email marketing for a small business on a tight budget](https://tooldb.org/blog/best-email-marketing-tools-for-small-business)
+- [Mailchimp alternatives and a safe list migration](https://tooldb.org/blog/mailchimp-alternatives-worth-switching-to)
+- [Email marketing platforms for teams with shared lists](https://tooldb.org/blog/best-business-email-marketing-platforms)
 
 ### CRM & Sales
 
-- [Free vs Paid CRM: When to Upgrade](https://tooldb.org/blog/free-vs-paid-crm-when-to-upgrade)
-- [Best CRM Software for Small Business](https://tooldb.org/blog/best-crm-software-for-small-business)
-- [Best Sales Prospecting Tools](https://tooldb.org/blog/best-sales-prospecting-tools)
-- [Best Sales Automation Tools for Small Business](https://tooldb.org/blog/best-sales-automation-tools-for-small-business)
-- [Best Cold Email Software](https://tooldb.org/blog/best-cold-email-software)
-- [Best Tools for Sales Reps](https://tooldb.org/blog/best-tools-for-sales-reps)
+- [Free vs paid CRM and the cost of manual work](https://tooldb.org/blog/free-vs-paid-crm-when-to-upgrade)
+- [A small business CRM for the second salesperson](https://tooldb.org/blog/best-crm-software-for-small-business)
+- [Sales prospecting tools and the cost of a usable lead](https://tooldb.org/blog/best-sales-prospecting-tools)
+- [Sales automation for a small team sharing one pipeline](https://tooldb.org/blog/best-sales-automation-tools-for-small-business)
+- [Cold email software and the follow-up that should stop](https://tooldb.org/blog/best-cold-email-software)
+- [Sales rep tools for the hour after a demo](https://tooldb.org/blog/best-tools-for-sales-reps)
 
 ### Project Management & Productivity
 
-- [How to Choose a Project Management Tool](https://tooldb.org/blog/how-to-choose-project-management-tool)
-- [Notion vs ClickUp vs Obsidian](https://tooldb.org/blog/notion-vs-clickup-vs-obsidian)
-- [Best Project Management Tools for Remote Teams](https://tooldb.org/blog/best-project-management-tools-for-remote-teams)
-- [Best Employee Productivity Tools for Remote Teams](https://tooldb.org/blog/best-employee-productivity-tools-for-remote-teams)
+- [How to choose a project management tool in one week](https://tooldb.org/blog/how-to-choose-project-management-tool)
+- [Notion, ClickUp or Obsidian for project notes?](https://tooldb.org/blog/notion-vs-clickup-vs-obsidian)
+- [Remote project management across a time-zone gap](https://tooldb.org/blog/best-project-management-tools-for-remote-teams)
+- [Remote productivity tools for time, tasks and shifts](https://tooldb.org/blog/best-employee-productivity-tools-for-remote-teams)
 
 ### AI Tools
 
-- [Best AI Meeting Assistants](https://tooldb.org/blog/best-ai-meeting-assistants)
-- [Best AI Tools for Small Business](https://tooldb.org/blog/best-ai-tools-for-small-business)
+- [AI meeting assistants and the decisions they miss](https://tooldb.org/blog/best-ai-meeting-assistants)
+- [Which AI tool saves a small business time?](https://tooldb.org/blog/best-ai-tools-for-small-business)
 
 ### Website & E-commerce
 
-- [Best Website Builders for Small Business](https://tooldb.org/blog/best-website-builders-for-small-business)
-- [Best Tools for Online Course Business](https://tooldb.org/blog/best-tools-for-online-course-business)
-- [Best Tools for Online Business](https://tooldb.org/blog/best-tools-for-online-business)
+- [Website builders for a small business with a portal](https://tooldb.org/blog/best-website-builders-for-small-business)
+- [Online course software for a paid workshop](https://tooldb.org/blog/best-tools-for-online-course-business)
+- [Online business tools from first order to first return](https://tooldb.org/blog/best-tools-for-online-business)
 
 ### Customer Support & Communication
 
-- [Best Customer Support Software](https://tooldb.org/blog/best-customer-support-software)
-- [Best Customer Communication Tools](https://tooldb.org/blog/best-customer-communication-tools)
-- [Best Tools for Customer Support Teams](https://tooldb.org/blog/best-tools-for-customer-support-teams)
+- [Choosing support software when the inbox gets crowded](https://tooldb.org/blog/best-customer-support-software)
+- [Customer communication across chat, email and phone](https://tooldb.org/blog/best-customer-communication-tools)
+- [Support team tools for a smoother shift change](https://tooldb.org/blog/best-tools-for-customer-support-teams)
 
 ### HR & Global Teams
 
-- [Best Global Payroll Software for Remote Teams](https://tooldb.org/blog/best-global-payroll-software-for-remote-teams)
-- [Best Tools for HR Managers](https://tooldb.org/blog/best-tools-for-hr-managers)
+- [Global payroll software for a team in several countries](https://tooldb.org/blog/best-global-payroll-software-for-remote-teams)
+- [HR software for a new hire whose start date changes](https://tooldb.org/blog/best-tools-for-hr-managers)
 
 ### Marketing & Digital
 
-- [Best Tools for Digital Marketers](https://tooldb.org/blog/best-tools-for-digital-marketers)
+- [Digital marketing tools for a traffic drop](https://tooldb.org/blog/best-tools-for-digital-marketers)
 
 ### Education
 
-- [Best Tools for Teachers](https://tooldb.org/blog/best-tools-for-teachers)
+- [Teaching tools for a lesson students can revisit](https://tooldb.org/blog/best-tools-for-teachers)
 
 ### Finance & Accounting
 
-- [Best Tools for Accountants](https://tooldb.org/blog/best-tools-for-accountants)
-
-## Canonical Entities
-
-Each software page represents a single software product and may include:
-
-- Product name
-- Description
-- Categories
-- Supported platforms
-- Pricing model
-- Key features
-- Use cases
-- Alternatives
-- Official website
-
-Each alternatives page represents a curated comparison between one popular software product and a selected set of alternative tools.
-
-Each comparison page represents an in-depth head-to-head analysis of 3-4 competing products across pricing, features, target audience, and real-world use cases.
+- [Accounting tools for a clean month-end handover](https://tooldb.org/blog/best-tools-for-accountants)
 
 ## Information
 

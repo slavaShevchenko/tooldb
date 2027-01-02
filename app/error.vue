@@ -5,9 +5,7 @@
         <p class="error-code">{{ error?.statusCode || 404 }}</p>
         <h1 class="error-title">{{ title }}</h1>
         <p class="error-description">{{ description }}</p>
-        <NuxtLink to="/" class="error-link">
-          <BaseButton>Back to Home</BaseButton>
-        </NuxtLink>
+        <BaseButton to="/" class="error-link">Back to Home</BaseButton>
       </div>
     </BaseContainer>
   </div>
@@ -33,8 +31,8 @@ const description = computed(() =>
 )
 
 useSeo({
-  title: `${title} - ToolDB`,
-  description: description.value,
+  title: computed(() => `${title.value} - ToolDB`),
+  description,
   robots: 'noindex',
 })
 </script>

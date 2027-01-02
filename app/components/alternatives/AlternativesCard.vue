@@ -166,8 +166,8 @@ const getToolName = (slug: string) => {
 
 .tagline {
   color: var(--color-text-secondary);
-  font-size: var(--font-size-xs);
-  line-height: 1.4;
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-compact);
 }
 
 .footer {

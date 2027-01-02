@@ -108,7 +108,7 @@ const getCategoryName = (slug: string) => {
 }
 .alt-card__description {
   font-size: var(--font-size-xs);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 .logo-image {
   border-radius: var(--radius-xl);

@@ -6,19 +6,8 @@ export const useSoftwareApplicationJsonLd = (tool: {
   description: string
   slug: string
   logo: string
-  pricing: string
-  platforms: string[]
   categories: string[]
 }, rating?: MaybeRefOrGetter<ToolRatingAggregate | null>) => {
-  const platformMap: Record<string, string> = {
-    web: 'Web',
-    ios: 'iOS',
-    android: 'Android',
-    windows: 'Windows',
-    mac: 'macOS',
-    linux: 'Linux',
-  }
-
   const applicationCategory = tool.categories.includes('web-development')
     ? 'DeveloperApplication'
     : tool.categories.includes('security')
@@ -42,7 +31,6 @@ export const useSoftwareApplicationJsonLd = (tool: {
       url: `https://tooldb.org/tools/${tool.slug}`,
       image: absoluteUrl(tool.logo),
       applicationCategory,
-      operatingSystem: tool.platforms.map(p => platformMap[p] || p).join(', '),
       ...(aggregate && aggregate.count > 0
         ? {
             aggregateRating: {
@@ -212,7 +200,7 @@ export const useBlogPostingJsonLd = (post: {
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.description,
-    image: post.image,
+    image: post.image ? new URL(post.image, 'https://tooldb.org').href : undefined,
     url: `https://tooldb.org/blog/${post.slug}`,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,

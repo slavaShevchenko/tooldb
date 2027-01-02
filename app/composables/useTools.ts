@@ -12,19 +12,11 @@ import {
 } from '~/constants/tools'
 
 export const useTools = () => {
-  /**
-   * Returns the highest-rated tools.
-   * Tools are sorted by rating first and review count second.
-   */
+  // Show different categories without ranking products by seed ratings.
   const trendingTools = computed(() =>
-    [...tools]
-      .sort((a, b) => {
-        if (b.rating !== a.rating) {
-          return b.rating - a.rating
-        }
-
-        return b.reviewCount - a.reviewCount
-      })
+    categories
+      .map(category => tools.find(tool => !tool.status && tool.categories[0] === category.slug))
+      .filter((tool): tool is Tool => Boolean(tool))
       .slice(0, HOMEPAGE_TRENDING_TOOLS_LIMIT),
   )
 
@@ -35,17 +27,13 @@ export const useTools = () => {
    */
   const featuredTools = computed(() =>
     tools
-      .filter(tool => tool.featured)
+      .filter(tool => tool.featured && !tool.status)
       .sort((a, b) => Number(b.id) - Number(a.id))
       .slice(0, HOMEPAGE_FEATURED_TOOLS_LIMIT),
   )
 
-  /**
-   * Returns the most recently updated tools.
-   * Tools are sorted by the last updated date.
-   */
   const recentlyAddedTools = computed(() =>
-    [...tools]
+    tools.filter(tool => !tool.status)
       .sort((a, b) => Number(b.id) - Number(a.id))
       .slice(0, HOMEPAGE_RECENTLY_ADDED_TOOLS_LIMIT)
   )
@@ -153,7 +141,7 @@ export const useTools = () => {
     }
 
     return tools
-      .filter(candidate => candidate.slug !== slug)
+      .filter(candidate => !candidate.status && candidate.slug !== slug)
       .map(candidate => {
         const score = candidate.categories.reduce(
           (total, category) =>
@@ -207,7 +195,7 @@ export const useTools = () => {
 
     const categoryTools = tools
       .filter(candidate =>
-        candidate.categories.includes(primaryCategory),
+        (candidate.slug === tool.slug || !candidate.status) && candidate.categories.includes(primaryCategory),
       )
       .sort((a, b) => Number(a.id) - Number(b.id))
 

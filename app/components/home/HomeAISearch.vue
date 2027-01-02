@@ -1,7 +1,8 @@
 <template>
   <LayoutSection
-    title="AI-Powered Search"
-    description="Discover the perfect software for your business with our intelligent AI-powered search. Simply describe your needs in natural language, and our advanced algorithm will instantly match you with the most relevant digital tools from our comprehensive catalog. Whether you're looking for project management platforms, CRM systems, marketing automation, accounting software, or specialized SaaS solutions, our AI understands your requirements and recommends tools that fit your workflow, team size, and budget. Stop browsing through endless lists — let artificial intelligence do the research for you and find the best tools to boost your productivity and streamline your operations."
+    id="ai-search"
+    title="AI Search — find software by task"
+    description="Tell us what you want to do and which feature matters most. For example, “I host a podcast online and need a separate audio track for each guest.” AI Search uses your description to suggest tools from the ToolDB directory."
   >
     <div class="ai-search-wrapper">
       <div class="ai-search">
@@ -13,7 +14,8 @@
 
         <BaseInput
           v-model="aiQuery"
-          placeholder="What do you need a tool for?"
+          placeholder="Describe your task"
+          aria-label="Describe your task for AI Search"
           variant="transparent"
           :disabled="isLoading"
           @keyup.enter="handleSearch"
@@ -29,7 +31,7 @@
             :size="18"
             class="spinner"
           />
-          {{ isLoading ? 'Searching...' : 'Search' }}
+          {{ isLoading ? 'Searching...' : 'Find tools' }}
         </BaseButton>
       </div>
 
@@ -59,7 +61,7 @@
         </div>
 
         <div class="ai-search-empty-description">
-          Try searching with a different description or keywords.
+          Try describing one task at a time or leave out an optional requirement.
         </div>
       </div>
 
@@ -100,6 +102,10 @@ const handleSearch = async () => {
 </script>
 
 <style scoped lang="scss">
+#ai-search {
+  scroll-margin-top: var(--space-2);
+}
+
 .ai-search-wrapper {
   position: relative;
 }

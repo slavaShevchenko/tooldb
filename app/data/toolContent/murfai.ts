@@ -1,17 +1,31 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const murfAiContent: ToolContent = {
-  overview: `Murf AI is a professional text-to-speech platform that transforms written content into realistic, studio-quality voiceovers using advanced artificial intelligence. Designed for content creators, educators, marketers, video producers, and businesses of all sizes, Murf AI eliminates the need to hire expensive voice actors or spend hours recording and editing audio. With its intuitive web-based interface, users can generate natural-sounding voiceovers in minutes, making professional audio production accessible to everyone regardless of technical expertise or budget.
+  overview: `Murf provides a browser-based studio for producing narration and speech services that developers can connect to software. The distinction matters because a recorded lesson and a spoken interaction have different definitions of a successful result.
 
-One of Murf AI's standout features is its extensive library of over 130 AI voices across 20+ languages and accents. Each voice offers unique characteristics, tones, and emotional ranges, allowing users to select the perfect voice for their specific project. Whether you need a warm and friendly narrator for an explainer video, an authoritative voice for a corporate presentation, or an engaging tone for a podcast intro, Murf AI provides the variety needed to match your brand and audience. Users can fine-tune every aspect of the voiceover, including pitch, speed, pause duration, pronunciation, emphasis on specific words, and emotional tone to achieve the exact delivery they're looking for.
+A recorded tutorial needs precise timing. A phone assistant needs to start talking promptly and handle pauses. For narration, line up the voice with the screen recording before committing to a script. For an app, measure the wait from the end of a question to the first audible word.
 
-The platform excels at creating voiceovers for diverse content types. Video creators use Murf AI to add narration to YouTube videos, social media content, training materials, and promotional clips without the hassle of recording themselves. E-learning professionals leverage the platform to produce engaging audio for online courses, educational videos, and training modules that keep learners attentive. Marketers generate voiceovers for advertisements, product demos, and brand videos that sound polished and professional. Podcasters use Murf AI for intros, outros, and segments where they need consistent audio quality without recording sessions.
+## Lining up a tutorial
 
-Murf AI includes powerful collaboration and production features that streamline the voiceover creation process. Users can work on projects with team members, share voiceovers for feedback, and maintain consistent branding across all audio content. The platform supports custom voice creation, allowing businesses to develop unique branded voices that reflect their identity. Integration capabilities with popular video editing software and cloud storage platforms make it easy to incorporate Murf AI voiceovers into existing workflows and production pipelines.
+Murf Studio puts blocks of voice, visual media and background audio on a timeline. A practical way to prepare a project is to divide the script at the points where something on screen changes. Give the instruction to open a menu its own block, leave room for the pointer to move, then explain the option the viewer should choose.
 
-The platform's AI technology continuously improves through machine learning, resulting in increasingly natural speech patterns, better pronunciation of technical terms and brand names, and more human-like intonation. Murf AI handles complex content with ease, including acronyms, numbers, dates, technical terminology, and foreign words. The ability to upload scripts directly, use templates for recurring content types, and save favorite voice settings makes the platform highly efficient for users who produce voiceovers regularly.
+Imagine a lesson on entering a delivery address. The narrator says “Choose your country” as the menu opens. A short silence lets the viewer find the entry before hearing the next instruction. Generating the whole paragraph in one pass can make that pause awkward to add. Working in smaller blocks gives you more control when the design changes and the recording needs another two seconds.
 
-Murf AI offers a free tier that allows users to explore the platform's capabilities and create sample voiceovers before committing to a paid plan. Premium subscriptions unlock the full voice library, commercial usage rights, high-quality audio exports, and advanced customization features. For businesses and content creators who produce audio content frequently, Murf AI provides significant cost savings compared to traditional voiceover services while delivering comparable or better quality.
+A separate preview of one block is handy for pronunciation. The full preview answers a different question. Does the instructor sound as if they have changed pace halfway through the explanation? Listen across the boundaries of blocks and check the volume against any music or sound from the recorded application.
 
-Overall, Murf AI represents a major advancement in text-to-speech technology, making professional voiceover production accessible, affordable, and efficient. Its combination of realistic voices, extensive customization options, and user-friendly interface makes it an excellent choice for anyone who needs high-quality audio content but lacks the time, budget, or technical skills for traditional recording methods.`
+## Speech in an application
+
+A developer evaluating a voice API needs a sample that resembles the actual exchange. Take a delivery assistant reading a reference number followed by an estimated arrival time. A listener should be able to write down the number and recognize which part of the sentence gives the time. A natural reading of a product description tells you very little about that task.
+
+Record the delay through the entire application, including the time spent looking up the order and preparing the answer. Measure the first request after a quiet period as well as a series of consecutive requests. If the delay happens before the text reaches the speech service, changing the voice will do little to improve the call.
+
+## Planning a production budget
+
+For recorded material, count the languages, editorial changes and replacement sections you expect in a typical month. Compare the studio’s output options and the usage rights that apply to your intended audience. For an application, estimate traffic using actual conversation lengths and check how retries are charged.
+
+A team publishing a handful of internal lessons can learn a great deal from finishing one three-minute video. Keep the script and media files together, then ask a second editor to revise one screen. The cost of the next update often determines whether the workflow lasts.`,
+  sources: [
+    { label: 'Murf AI website', url: 'https://murf.ai' },
+    { label: 'Murf Studio workspace and timeline', url: 'https://help.murf.ai/murf-studio-basics' },
+  ],
 }

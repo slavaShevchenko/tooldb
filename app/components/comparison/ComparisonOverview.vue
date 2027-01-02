@@ -1,7 +1,7 @@
 <template>
   <LayoutSection
     :title="comparison.overview.title"
-    :description="comparison.overview.description"
+    :description="comparison.overview.description === comparison.description ? undefined : comparison.overview.description"
   >
     <div class="overview-grid">
       <div
@@ -35,6 +35,7 @@
                 View Details <span>→</span>
               </BaseButton>
               <BaseButton
+                v-if="!tool.status"
                 :href="tool.affiliateUrl ?? tool.website"
                 target="_blank"
                 variant="primary"
@@ -51,20 +52,7 @@
             </div>
           </div>
         </div>
-        <div class="features">
-          <div
-            v-for="feature in tool.features"
-            :key="`${feature.id}${feature.title}${feature.description}`"
-            class="feature"
-          >
-            <BaseIcon
-              :name="feature.icon"
-              :size="16"
-              color="var(--color-primary)"
-            />
-            <span>{{ feature.title }}</span>
-          </div>
-        </div>
+        <p class="tool-description">{{ tool.description }}</p>
       </div>
     </div>
   </LayoutSection>
@@ -75,16 +63,13 @@ import type { ComparisonPage } from '~/types/comparison'
 import type { Tool } from '~/types/tool'
 import { routes } from '~/constants/routes'
 
-const props = defineProps<{
+defineProps<{
   comparison: ComparisonPage
   comparisonTools: Tool[]
 }>()
 </script>
 
 <style scoped lang="scss">
-::v-deep(.description) {
-  line-height: 1.4;
-}
 .overview-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -127,38 +112,18 @@ const props = defineProps<{
 
 .tool-tagline {
   flex: 1 1 auto;
+}
+
+.tool-tagline,
+.tool-description {
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 
 .tool-buttons {
   display: flex;
   gap: var(--space-1);
-}
-
-.features {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-0-5);
-  align-items: center;
-}
-
-.feature {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-0-5);
-  padding: var(--space-0-25) var(--space-0-75);
-  color: var(--color-text);
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-medium);
-  text-decoration: none;
-  white-space: nowrap;
-  background: var(--color-primary-10);
-  border: 1px solid var(--color-primary-25);
-  border-radius: var(--radius-pill);
-  transition: var(--transition-fast);
 }
 
 @media (max-width: 1023px) {

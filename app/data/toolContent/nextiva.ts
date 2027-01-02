@@ -1,13 +1,20 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const nextivaContent: ToolContent = {
-  overview: `Nextiva is a unified business communications platform that combines VoIP phone, video conferencing, SMS, team messaging, and customer experience management into a single system. Founded nearly two decades ago, Nextiva has evolved from a traditional business phone provider into an AI-powered CXM platform serving businesses from solo founders to large enterprises. Its primary appeal is offering comprehensive communications at accessible price points with strong reliability.
+  overview: `Map the path of a call to a branch that closes earlier than headquarters. Try a holiday exception, a transfer and an unanswered extension. A small office may only need a reliable phone menu, while a busy queue needs staffing reports as well.
 
-Every plan includes business phone, video conferencing, SMS, and team messaging — features that competitors often gate behind higher tiers. The Core plan at $15/user/month (annual billing) covers the essentials for small businesses: unlimited calling, auto-attendant, voicemail-to-email, and mobile apps. This bundled approach simplifies purchasing decisions and avoids the nickel-and-diming common with modular UCaaS platforms.
+## How Nextiva works
 
-The Auto-Attendant and IVR system provides professional call handling with custom greetings, department routing, business hours scheduling, ring groups, and after-hours voicemail. Configuration is self-service through a web portal without requiring telecom expertise or professional services. For small businesses that want to project professionalism without hiring a receptionist, this feature alone justifies the investment.
+The Auto-Attendant and IVR system provides professional call handling with custom greetings, department routing, business hours scheduling, ring groups, and after-hours voicemail. Configuration is self-service through a web portal without requiring telecom expertise or professional services.
 
-Nextiva's AI-powered CXM features include sentiment analysis, conversation summaries, and customer journey analytics across calls, chats, and emails. These capabilities help teams identify service quality issues, spot trends, and coach agents based on actual interaction data rather than anecdotal feedback. The platform maintains a 99.999% uptime SLA with redundant data centers, providing enterprise-grade reliability at SMB pricing.
+Nextiva's AI-powered CXM features include sentiment analysis, conversation summaries, and customer journey analytics across calls, chats, and emails.
 
-Engage ($25/user/month) adds call recording, live chat, and chatbot capabilities. Power Suite CX ($35/user/month) includes full contact center features with queues, advanced routing, and supervisor tools. Enterprise plans start at $129/agent/month with dedicated support and custom integrations. For businesses seeking a single vendor for all communications needs, Nextiva offers breadth and value that few competitors match.`
+## Who answers when the queue is full?
+
+Consider a caller who has already waited five minutes and reaches a receptionist with no access to the order record. A fast pickup makes the report look good while the caller still has to start over. Write down what the next person needs to see before accepting the transfer.
+
+For a small practice, a shared voicemail with a named owner might cover lunch. A dispatch team may need someone watching the queue throughout the day. Price those two arrangements separately and include the effort of updating the schedule when a colleague is out.`,
+  sources: [
+    { label: 'Nextiva website', url: 'https://www.nextiva.com' },
+  ],
 }

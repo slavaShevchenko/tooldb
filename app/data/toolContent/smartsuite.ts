@@ -1,15 +1,22 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const smartsuiteContent: ToolContent = {
-  overview: `SmartSuite is a work management platform designed to consolidate the functionality of multiple disconnected productivity tools — project management, process automation, forms, dashboards, and collaboration — into a single unified system. Rather than forcing teams to juggle Notion for documentation, Airtable for databases, Asana for tasks, and Monday for projects, SmartSuite provides all these capabilities within one platform with data flowing naturally between them.
+  overview: `Take one control used in two internal reviews. Assign an owner and attach sample evidence, then replace the document. Check whether both reviews point to the current evidence and whether an auditor can still understand the previous decision.
 
-The platform's core building block is the Solution, a flexible container that can represent a project, process, CRM, asset tracker, content calendar, or any other work structure your team needs. Each Solution contains records with custom fields, and those records can be viewed through multiple lenses — grid, kanban, calendar, timeline, gallery, or map — without duplicating data. This flexibility means the same platform serves sales teams tracking deals, operations teams managing inventory, marketing teams planning campaigns, and HR teams running onboarding.
+## How SmartSuite works
 
-SmartSuite's workflow automation engine enables complex multi-step processes without code. Triggers fire on record creation, field changes, or schedules, and actions can update records, send notifications, create tasks, run calculations, or integrate with external systems. Conditional logic, loops, and error handling support sophisticated business processes that previously required custom development or expensive middleware.
+SmartSuite's workflow automation engine enables complex multi-step processes without code. Triggers fire on record creation, field changes, or schedules, and actions can update records, send notifications, create tasks, run calculations, or integrate with external systems.
 
-Custom forms with conditional logic, file uploads, e-signatures, and approval workflows feed data directly into Solutions. External stakeholders — clients, vendors, applicants — can submit information through branded forms without SmartSuite accounts, while internal teams manage that information with full platform capabilities. This bridges the gap between internal operations and external collaboration.
+Custom forms with conditional logic, file uploads, e-signatures, and approval workflows feed data directly into Solutions. External stakeholders — clients, vendors, applicants — can submit information through branded forms without SmartSuite accounts, while internal teams manage that information with full platform capabilities.
 
-Native integrations connect SmartSuite with Slack, Microsoft Teams, Google Workspace, Zapier, and hundreds of other business applications. Bi-directional sync keeps data consistent across systems, and webhooks enable custom integrations for specialized requirements. The API provides programmatic access for teams building custom experiences.
+Bi-directional sync keeps data consistent across systems, and webhooks enable custom integrations for specialized requirements. The API provides programmatic access for teams building custom experiences.
 
-Pricing starts at $15/user/month (annual billing) for the Team plan with core functionality, scaling to $32 for Professional with advanced automation and $50 for Enterprise with governance and security controls. A free plan supports individual users exploring the platform. For organizations paying for five or more separate productivity subscriptions, SmartSuite's consolidation often delivers both cost savings and operational clarity.`
+## What happens when an exception expires?
+
+An operations team agrees to let a supplier deliver one document late. Record the exception, the person who approved it and the new due date against the supplier. The next reviewer needs to distinguish a temporary decision from a permanent change in policy.
+
+Give the buyer a list of pending renewals and the operations lead a list of overdue evidence. Both should lead back to the same decision.`,
+  sources: [
+    { label: 'SmartSuite website', url: 'https://smartsuite.com' },
+  ],
 }

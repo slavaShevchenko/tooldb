@@ -1,25 +1,18 @@
 export default defineNuxtRouteMiddleware((to) => {
-  // Не обрабатывай системные маршруты
-  if (to.path === '/sitemap.xml' || to.path.startsWith('/api/') || to.path.startsWith('/__')) return
+  if (import.meta.client) return
 
-  if (import.meta.server) {
-    const event = useRequestEvent()
-    const host = event?.node.req.headers.host || ''
+  const { public: { siteUrl } } = useRuntimeConfig()
+  const canonical = new URL(siteUrl)
+  const headers = useRequestHeaders(['host', 'x-forwarded-proto'])
+  const host = headers.host?.toLowerCase().replace(/:(80|443)$/, '')
+  const protocol = headers['x-forwarded-proto']?.split(',')[0]?.trim()
+  const isAlias = host === `www.${canonical.hostname}`
+  const isHttp = host === canonical.hostname && protocol === 'http'
 
-    // Редирект с www на без www
-    if (host.startsWith('www.')) {
-      const newHost = host.replace('www.', '')
-      const protocol = event?.node.req.headers['x-forwarded-proto'] || 'https'
-      const url = `${protocol}://${newHost}${to.fullPath}`
+  if (!isAlias && !isHttp) return
 
-      return navigateTo(url, { redirectCode: 301 })
-    }
-
-    // Редирект с http на https (если не localhost)
-    const protocol = event?.node.req.headers['x-forwarded-proto'] || 'http'
-    if (protocol === 'http' && !host.includes('localhost')) {
-      const url = `https://${host}${to.fullPath}`
-      return navigateTo(url, { redirectCode: 301 })
-    }
-  }
+  return navigateTo(`${canonical.origin}${to.fullPath}`, {
+    external: true,
+    redirectCode: 301,
+  })
 })

@@ -3,41 +3,32 @@
     <LayoutSection
       heading-tag="h1"
       title="Affiliate Disclosure"
-      description="How ToolDB handles affiliate relationships and editorial ratings."
+      description="How ToolDB handles affiliate relationships and visitor ratings."
     >
       <div class="disclosure-page">
         <section>
           <h2>Affiliate links</h2>
           <p>
-            ToolDB may use affiliate links. When a tool page contains an
-            affiliate link, it is identified with a disclosure near the link.
+            Some links to product websites are affiliate links.
             If you purchase through an affiliate link, ToolDB may earn a
             commission at no additional cost to you.
           </p>
         </section>
 
         <section>
-          <h2>Editorial independence and ratings</h2>
+          <h2>Visitor ratings</h2>
           <p>
-            Tool ratings are based on publicly available information from
-            the internet and the personal opinions of ToolDB authors.
-            Ratings are editorial assessments, not guarantees or
-            recommendations tailored to your specific needs.
-          </p>
-          <p>
-            Affiliate commissions do not determine our editorial ratings
-            or guarantee positive coverage. We do not claim personal
-            experience with a tool unless we explicitly say so.
+            The star widget on product pages shows votes from ToolDB visitors.
+            A vote does not verify that the visitor bought or used the product.
+            Check how many people voted before you rely on an average.
           </p>
         </section>
 
         <section>
           <h2>Other material relationships</h2>
           <p>
-            ToolDB may receive free or discounted access to products,
-            sponsorships, or other benefits in connection with a tool.
-            We disclose material relationships on the relevant tool page
-            when applicable.
+            Vendors can pay for a listing or a link in an article. A paid
+            placement does not count as a vote in the product rating.
           </p>
         </section>
 
@@ -53,7 +44,7 @@
         </section>
 
         <p class="disclosure-page__updated">
-          Last updated: December 8, 2026
+          Last updated: January 1, 2027
         </p>
       </div>
     </LayoutSection>
@@ -65,9 +56,14 @@ definePageMeta({
   breadcrumb: 'Affiliate Disclosure',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Home', url: '/' },
+  { name: 'Affiliate Disclosure', url: '/affiliate-disclosure' },
+])
+
 useSeo({
   title: 'Affiliate Disclosure - ToolDB',
-  description: 'Learn how ToolDB handles affiliate links and how they relate to our editorial ratings.',
+  description: 'Learn how ToolDB handles affiliate links and how they relate to our visitor ratings.',
   canonical: 'https://tooldb.org/affiliate-disclosure',
 })
 </script>
@@ -95,8 +91,7 @@ h2 {
 p {
   margin: 0;
 
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  line-height: var(--line-height-body);
 }
 
 p + p {

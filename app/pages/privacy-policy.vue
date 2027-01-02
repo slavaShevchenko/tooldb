@@ -197,6 +197,11 @@ definePageMeta({
   breadcrumb: 'Privacy Policy',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Home', url: '/' },
+  { name: 'Privacy Policy', url: '/privacy-policy' },
+])
+
 useSeo({
   title: privacySeo.title,
   description: privacySeo.description,
@@ -227,8 +232,7 @@ h2 {
 p {
   margin: 0;
 
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  line-height: var(--line-height-body);
 }
 
 p + p {

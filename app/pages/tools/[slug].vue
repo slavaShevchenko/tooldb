@@ -25,7 +25,9 @@ if (!tool.value) {
 
 const { aggregate } = await useToolRating(tool.value.slug)
 
-useSoftwareApplicationJsonLd(tool.value, aggregate)
+if (!tool.value.status) {
+  useSoftwareApplicationJsonLd(tool.value, aggregate)
+}
 
 useBreadcrumbJsonLd([
   { name: 'Home', url: '/' },

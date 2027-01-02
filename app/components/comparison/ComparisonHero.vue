@@ -1,6 +1,7 @@
 <template>
   <section class="hero">
-    <div class="hero__date">{{ comparison.date }}</div>
+    <div class="hero__date"><template v-if="comparison.updatedAt">Updated {{ comparison.updatedAt }}</template>
+      <template v-else>{{ comparison.date }}</template></div>
 
     <div class="hero__left">
       <h1 class="title">
@@ -92,14 +93,12 @@ const getCategoryName = (slug: string) => {
 
 .title {
   margin-bottom: var(--space-1);
-  font-size: var(--font-size-3xl);
   font-weight: var(--font-weight-bold);
-  line-height: 1;
 }
 .description {
   color: var(--color-text-secondary);
   font-size: var(--font-size-lg);
-  line-height: 1.6;
+  line-height: var(--line-height-body);
 }
 .categories {
   display: flex;
@@ -159,15 +158,10 @@ const getCategoryName = (slug: string) => {
   .hero {
     display: block;
   }
-  .title[data-v-c810d81b] {
-    font-size: var(--font-size-2xl);
-    line-height: 1;
-  }
 
-  .description[data-v-c810d81b] {
+  .description {
     margin-bottom: var(--space-2);
     font-size: var(--font-size-md);
-    line-height: 1.4;
   }
 }
 </style>

@@ -1,15 +1,31 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const quickbooksContent: ToolContent = {
-  overview: `QuickBooks is one of the world's most popular accounting software platforms designed to help businesses manage their finances from a single place. Developed by Intuit, it combines bookkeeping, invoicing, expense tracking, payroll, tax preparation, inventory management, and financial reporting into an intuitive cloud-based solution. Whether you're a freelancer, a startup founder, or managing a growing company, QuickBooks helps simplify day-to-day accounting tasks and reduces the amount of manual work required to keep financial records accurate.
-  
-One of the platform's biggest strengths is its ease of use. Users can create professional invoices, automatically categorize expenses, connect bank accounts, reconcile transactions, monitor cash flow, and generate detailed financial reports without requiring advanced accounting knowledge. Automation features save time by importing transactions, sending recurring invoices, calculating taxes, and reminding customers about overdue payments.
+  overview: `QuickBooks Online earns its keep when the question changes from “Did I send that invoice?” to “Why does the balance in my account disagree with the money customers say they paid?” It keeps invoices, customer payments, supplier bills and bank activity in one accounting file. The relationship between those records is the reason to consider moving beyond a folder of receipts and a spreadsheet.
 
-QuickBooks integrates with hundreds of popular business applications, including payment processors, ecommerce platforms, CRM systems, payroll services, and productivity tools. This makes it a flexible choice for businesses looking to centralize financial operations while keeping existing workflows intact. Its cloud-first approach also allows teams to securely access financial data from virtually anywhere.
+## From a customer invoice to the bank
 
-The platform is available in several plans that scale from self-employed professionals to larger organizations with multiple users and more advanced accounting requirements. Businesses can choose features based on their size and gradually upgrade as their needs evolve.
+Imagine a small design studio that bills for an initial concept and a second round of artwork. The project manager needs to know which work the customer approved. The bookkeeper needs to know which invoices remain outstanding. The owner wants to see how much cash actually reached the bank. Those are three views of the same job, and an invoice on its own answers only part of the question.
 
-Although QuickBooks offers an extensive feature set, it may be more powerful than necessary for very small businesses with basic accounting needs. Some advanced capabilities are available only on higher-tier plans, and international availability varies depending on the region.
+Suppose a customer pays two invoices in one transfer. You want both invoices marked paid and just one deposit in the bank register. Entering the deposit as a new sale would count the revenue twice.
 
-Overall, QuickBooks remains one of the best accounting software solutions for small and medium-sized businesses thanks to its balance of powerful financial tools, automation, integrations, and ease of use. It is an excellent choice for companies looking to improve bookkeeping accuracy, streamline accounting workflows, and gain better visibility into their financial performance.`
+That small example makes a useful trial for anyone moving from a spreadsheet. Include a processor fee and ask your bookkeeper to trace the deposit back to both invoices. If you only need to send a PDF and never reconcile payments, a simpler invoicing tool may be enough.
+
+Intuit documents a particular workflow for payments that arrive at the bank in a batch. Payments can wait in Undeposited Funds until you combine them into a deposit that matches the bank statement. This matters for a shop that takes several payments at the counter but sees one amount on its statement the following morning.
+
+## What the owner and bookkeeper should agree on
+
+A bank feed can bring transactions into view. It still takes a decision to distinguish a supplier payment from a transfer between the company’s own accounts. A merchant name alone might cover office supplies, something purchased for a client and a personal item that needs review. Ask the person keeping the books which transactions they want you to explain before establishing rules for recurring items.
+
+For a first month, pick a period you already understand. Compare the outstanding invoices by customer, the supplier balances and the closing bank balance with the old records. A correct total can hide a payment assigned to the wrong invoice. Leave a note beside each discrepancy so the next person can follow the decision.
+
+## Choosing a subscription
+
+QuickBooks is a family of products. This overview concerns the online accounting service. Check the edition sold in your country, especially if you need payroll, inventory, project costs or a particular local bank connection. A US product page may describe a different bundle from the one available to your business.
+
+Take the reports you already send to your accountant to the trial. Have them open a transaction behind a figure and export the records they would need at year end. If they can use the same file without asking you to email a new spreadsheet every Friday, that change alone may justify the subscription.`,
+  sources: [
+    { label: 'QuickBooks website', url: 'https://quickbooks.intuit.com/online/' },
+    { label: 'Recording bank deposits in QuickBooks Online', url: 'https://quickbooks.intuit.com/learn-support/en-global/help-article/bank-deposits/record-make-bank-deposits-quickbooks-online/L2BBZOPdr_ROW_en' },
+  ],
 }

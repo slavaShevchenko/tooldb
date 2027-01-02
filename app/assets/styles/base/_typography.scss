@@ -2,8 +2,12 @@ body {
   font-family: var(--font-family);
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-regular);
-  color: var(--color-text);
-  line-height: 1;
+  color: var(--color-text-body);
+  line-height: var(--line-height-compact);
+}
+
+p {
+  line-height: var(--line-height-body);
 }
 
 a {
@@ -18,7 +22,13 @@ ol {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-bold);
   color: var(--color-text);
-  line-height: 1;
-  letter-spacing: 1px;
+  line-height: var(--line-height-heading);
+  letter-spacing: 0.015em;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-size: clamp(var(--font-size-2xl), 4vw, var(--font-size-3xl));
 }

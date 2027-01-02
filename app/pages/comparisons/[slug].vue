@@ -53,7 +53,10 @@
       :comparison="comparison"
     />
 
+    <CommonSources v-if="comparison.sources?.length" :sources="comparison.sources" />
+
     <ComparisonRelatedArticles
+      v-if="relatedComparisons.length"
       :related-comparisons="relatedComparisons"
     />
 
@@ -108,6 +111,7 @@ useBreadcrumbJsonLd([
 ])
 
 useSeo({
+  type: 'article',
   title: comparison.value.title,
   description: comparison.value.description,
   canonical: `https://tooldb.org${routes.comparison(comparison.value.slug)}`,
@@ -127,21 +131,17 @@ useSeo({
   margin-bottom: var(--space-1);
   font-size: var(--font-size-2xl);
   font-weight: var(--font-weight-bold);
-  line-height: 1.3;
 }
 
 .text__section-content {
   margin-top: var(--space-1);
   display: flex;
   flex-direction: column;
-  gap: var(--space-1-5);
+  gap: var(--space-1);
 }
 
 .paragraph {
-  margin: 0;
-  font-size: var(--font-size-base);
-  line-height: 1.7;
-  color: var(--color-text-secondary);
+  max-width: var(--text-measure);
 }
 
 @media (max-width: 991px) {
@@ -151,11 +151,6 @@ useSeo({
 
   .text__section-title {
     font-size: var(--font-size-xl);
-  }
-
-  .paragraph {
-    font-size: var(--font-size-sm);
-    line-height: 1.7;
   }
 }
 </style>

@@ -1,3 +1,4 @@
+import { tools } from '~/data/tools'
 import toolsDataJson from '../../public/ai-search-data.json'
 
 interface ToolInfo {
@@ -15,7 +16,8 @@ interface ExtractedKeywords {
 
 // Данные зашиваются в бандл функции на этапе сборки:
 // на Vercel public/ недоступен в файловой системе, поэтому импорт, а не readFileSync
-const toolsData = toolsDataJson as ToolInfo[]
+const archived = new Set(tools.filter(tool => tool.status).map(tool => tool.slug))
+const toolsData: ToolInfo[] = toolsDataJson.filter(tool => !archived.has(tool.slug))
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
 const MODEL = 'qwen/qwen3.8-27b'

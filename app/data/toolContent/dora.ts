@@ -1,31 +1,24 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const doraContent: ToolContent = {
-  overview: `Dora represents the next generation of website building, combining AI-powered generation, 3D capabilities, and visual design tools to enable creating sophisticated 3D animated websites without coding or WebGL programming knowledge. The platform serves designers and creators wanting to build immersive web experiences that previously required specialized development skills.
+  overview: `Dora was a visual website builder associated with elaborate layouts, animation and scroll-driven pages. We could not verify an active publishing service. A secondary account reports that Dora AI closed in May 2026. With no current vendor confirmation available to us, the practical priority for an existing site owner is to check what remains online and secure the material needed for a move.
 
-The 3D web design capabilities democratize immersive experiences. Dora enables creating 3D scenes, animations, and interactive elements through visual interfaces rather than requiring WebGL programming or Three.js expertise. This accessibility opens 3D web design to designers without specialized development skills.
+A portfolio built around motion can be especially difficult to reconstruct from screenshots. The visitor may have learned about a project through the order in which text appeared, a change in camera position or an image that stayed in view while the surrounding material moved. Copying the final frame can lose most of that explanation.
 
-AI-powered generation accelerates creation workflows. Dora's AI generates layouts, animations, and 3D elements from text descriptions, enabling rapid prototyping and exploration of design concepts. This AI assistance reduces time from concept to functional website while maintaining creative control.
+## Recover the page before rebuilding the animation
 
-Visual design interface serves designers naturally. Dora's interface draws from design tool conventions familiar to Figma and Sketch users, enabling designers transitioning from 2D design to 3D web creation without learning programming paradigms. This design-first approach makes 3D web creation feel like natural extension of existing design skills.
+List the addresses clients and search visitors still use. Look at project links in proposals, social profiles, old emails and any analytics records you control. Identify the domain registrar and the account that manages the site’s DNS separately from the account used to design the site.
 
-No-code approach eliminates development barriers. Designers build complex interactive websites with scroll animations, 3D interactions, and responsive behaviors without writing JavaScript, CSS, or WebGL code. This no-code approach enables designers controlling entire website creation process without developer dependencies.
+Gather original images, models, video, text and any locally saved exports. For a page still accessible to you, record a walkthrough at desktop and phone widths. Describe the sequence in plain language. For example, a visitor should see the assembled lamp first, then its three components and finally the available finishes. That outline is a useful brief even if the original animation cannot be recovered.
 
-Scroll-triggered animations create engaging experiences. Dora enables creating sophisticated scroll-based animations where 3D elements, text, and images animate based on scroll position, creating storytelling websites that engage visitors through progressive revelation and interactive narratives.
+Build a readable version of the page from that outline. Give each project a heading, a clear description and a working contact route. Check that the story remains understandable when motion is reduced and when the page is navigated with a keyboard.
 
-Responsive design tools ensure cross-device experiences. Dora provides tools for designing responsive 3D websites that adapt across screen sizes, ensuring immersive experiences work on desktops, tablets, and mobile devices without separate mobile versions.
+## Selecting a new home
 
-Component system enables reusable elements. Designers create reusable 3D components and interactions, maintaining consistency across websites while accelerating creation of new projects through component libraries.
+Choose one representative project for a trial in another builder. Ask the person who will update the site to replace an image, revise the text and publish the change without disturbing neighboring sections. A platform that reproduces an elaborate launch animation may be a poor fit if an ordinary portfolio update requires rebuilding the entire sequence.
 
-Real-time preview provides immediate feedback. Changes appear instantly in preview, enabling rapid iteration and refinement without build processes or deployment delays. This immediate feedback accelerates creative exploration and refinement.
-
-The pricing structure serves different creator scales. Free tier enables evaluation with limited projects and Dora branding. Pro at $20/month provides unlimited projects and custom domains for professional use. Team at $40/user/month adds collaboration for design teams. This pricing makes 3D web creation accessible while supporting professional use.
-
-Dora's limitations center on platform maturity and customization depth compared to hand-coded solutions. As a newer platform, Dora has smaller ecosystem, fewer templates, and less community resources than established website builders. Additionally, while providing extensive capabilities, highly specific custom interactions might exceed Dora's visual tool capabilities, requiring traditional development approaches.
-
-The 3D focus may not suit all website types. Dora excels at creating immersive, animated experiences but might exceed needs for simple informational websites, blogs, or e-commerce sites where 3D capabilities aren't necessary.
-
-For users evaluating Dora, the platform fits designers wanting 3D web capabilities. It fits creators building immersive websites. It fits agencies creating standout client websites. It fits designers wanting no-code 3D web creation. It fit brands wanting distinctive web experiences. Users needing simple websites, preferring traditional development, or requiring extensive e-commerce features should consider Webflow, Framer, or traditional website builders alongside Dora.
-
-Dora represents the AI-powered 3D web design approach — recognizing that immersive web experiences should be accessible to designers without specialized development skills. The platform's combination of AI generation, 3D capabilities, and visual design tools serves creators wanting to build next-generation websites that engage through immersive experiences. For designers and brands wanting distinctive 3D web experiences without coding complexity, Dora provides the platform that makes immersive web creation accessible through visual design tools.`
+Where you control the domain, keep existing paths when practical and map changed addresses to their most relevant replacements. Check the contact form and links from outside the site. Restoring those paths can matter more to a working business than matching the exact timing of the old homepage.`,
+  sources: [
+    { label: 'Dora website', url: 'https://yeswelab.com/en/guides/build-websites-and-forms-with-ai/' },
+  ],
 }

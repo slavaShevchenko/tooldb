@@ -26,8 +26,6 @@ export default defineEventHandler(() => {
   const config = useRuntimeConfig()
   const siteUrl = config.public.siteUrl
 
-  const generatedAt = new Date().toISOString()
-
   const alternativesPages = Math.ceil(
     alternatives.length / PAGINATION.alternatives
   )
@@ -41,13 +39,13 @@ export default defineEventHandler(() => {
   )
 
   const staticUrls: SitemapUrl[] = [
-    { loc: routes.home(), changefreq: 'daily', priority: '1.0', lastmod: generatedAt },
+    { loc: routes.home(), changefreq: 'daily', priority: '1.0' },
     // Каталог /tools отключён — URL больше не публикуется в sitemap.
-    // { loc: routes.tools(), changefreq: 'daily', priority: '0.9', lastmod: generatedAt },
-    { loc: routes.categories(), changefreq: 'daily', priority: '0.9', lastmod: generatedAt },
-    { loc: routes.alternatives(), changefreq: 'weekly', priority: '0.8', lastmod: generatedAt },
-    { loc: routes.blog(), changefreq: 'weekly', priority: '0.7', lastmod: generatedAt },
-    { loc: routes.comparisons(), changefreq: 'weekly', priority: '0.7', lastmod: generatedAt },
+    // { loc: routes.tools(), changefreq: 'daily', priority: '0.9' },
+    { loc: routes.categories(), changefreq: 'daily', priority: '0.9' },
+    { loc: routes.alternatives(), changefreq: 'weekly', priority: '0.8' },
+    { loc: routes.blog(), changefreq: 'weekly', priority: '0.7' },
+    { loc: routes.comparisons(), changefreq: 'weekly', priority: '0.7' },
     { loc: routes.about(), changefreq: 'monthly', priority: '0.5' },
     { loc: routes.contact(), changefreq: 'monthly', priority: '0.5' },
     { loc: routes.privacyPolicy(), changefreq: 'monthly', priority: '0.3' },
@@ -60,8 +58,7 @@ export default defineEventHandler(() => {
     (_, index) => ({
       loc: `${routes.alternatives()}?page=${index + 2}`,
       changefreq: 'weekly',
-      priority: '0.7',
-      lastmod: generatedAt
+      priority: '0.7'
     })
   )
 
@@ -70,8 +67,7 @@ export default defineEventHandler(() => {
     (_, index) => ({
       loc: `${routes.blog()}?page=${index + 2}`,
       changefreq: 'weekly',
-      priority: '0.6',
-      lastmod: generatedAt
+      priority: '0.6'
     })
   )
 
@@ -80,16 +76,14 @@ export default defineEventHandler(() => {
     (_, index) => ({
       loc: `${routes.comparisons()}?page=${index + 2}`,
       changefreq: 'weekly',
-      priority: '0.6',
-      lastmod: generatedAt
+      priority: '0.6'
     })
   )
 
   const categoryUrls: SitemapUrl[] = categories.map(category => ({
     loc: routes.category(category.slug),
     changefreq: 'daily',
-    priority: '0.7',
-    lastmod: generatedAt
+    priority: '0.7'
   }))
 
   const toolUrls: SitemapUrl[] = tools.map(tool => ({
@@ -101,7 +95,6 @@ export default defineEventHandler(() => {
 
   const alternativeUrls: SitemapUrl[] = alternatives.map(alternative => ({
     loc: routes.alternative(alternative.slug),
-    lastmod: generatedAt,
     changefreq: 'weekly',
     priority: '0.7'
   }))
@@ -117,7 +110,7 @@ export default defineEventHandler(() => {
 
   const comparisonUrls: SitemapUrl[] = comporisonPosts.map(comparison => ({
     loc: routes.comparison(comparison.slug),
-    lastmod: generatedAt,
+    lastmod: comparison.updatedAt,
     changefreq: 'monthly',
     priority: '0.6'
   }))

@@ -1,39 +1,22 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const genevaContent: ToolContent = {
-  overview: `Geneva has emerged as the modern community platform for creators and brands, addressing the limitations of both Discord (too casual, gaming-focused) and traditional forums (too formal, outdated) by combining real-time chat, structured forums, live video, and content libraries in one unified experience. The platform serves creators, coaches, educators, and brands building engaged communities where members connect deeply around shared interests and content.
+  overview: `Geneva was a community app where people organized groups and conversations around shared interests. Bumble says it built its new US BFF experience on Geneva’s technology, adding group participation and messaging to one-to-one introductions. That product history is relevant if someone has sent you a Geneva invitation or you are researching a platform for a local club.
 
-The unified community experience eliminates tool fragmentation. Rather than using Discord for chat, a separate forum for discussions, Zoom for video calls, and another platform for content hosting, Geneva provides all capabilities in one cohesive platform. Members enjoy consistent experiences across interaction types without switching between disconnected tools or managing multiple logins.
+A technical connection between two apps does not establish that a specific group, account or message history moved with it. An invitation from a year ago might identify the right organizer while pointing to an obsolete place to join. Confirm the current route with the person who runs the group, particularly outside the United States, where availability can differ.
 
-Chat channels provide real-time connection. Geneva's chat channels enable instant conversation with threads, reactions, mentions, and rich media sharing. The chat experience feels familiar to Discord users while serving broader community types beyond gaming. Real-time messaging maintains community energy and enables spontaneous interactions that build relationships.
+## What changes for a local group?
 
-Forum discussions enable organized long-form content. Unlike chat's ephemeral nature, Geneva's forums provide structured spaces for detailed discussions, questions, resource sharing, and content that remains discoverable over time. Members seeking specific information find it through forum organization rather than scrolling through chat history. This combination of chat and forums serves both real-time connection and lasting knowledge.
+Consider a neighborhood photography club. Someone looking for their first Saturday walk needs to discover the group, find the next meeting point and ask whether the route is suitable for them. The organizer needs to change the location if the weather turns and make sure newcomers see the update. An established member might simply want to keep in touch with two people they met on the last walk.
 
-Live video capabilities enable real-time gatherings. Geneva includes built-in live streaming and video calling without requiring external platforms like Zoom or YouTube Live. Creators host live Q&A sessions, workshops, interviews, and community events directly within Geneva. Members join video gatherings without leaving the community platform or managing separate applications.
+Those are three different reasons to open a community app. A service built around discovering new friends may be a good starting point for the newcomer. The organizer should also test what happens after a person joins. Can a late arrival find the current plan without reading weeks of discussion? Who can correct a misleading post or remove an old meeting location?
 
-Content libraries organize educational resources. Creators structure courses, tutorials, resources, and exclusive content in organized libraries with lessons, modules, and progress tracking. Members access educational content systematically rather than hunting through scattered posts or external platforms. This library system transforms Geneva from discussion space into learning environment.
+## Moving an existing community
 
-The creator-focused design serves community builders. Geneva was built specifically for creators, coaches, educators, and brands rather than general social networking or gaming. Features prioritize community building, content delivery, and member engagement over casual socializing. This focus means Geneva understands creator needs better than general-purpose platforms.
+Start with a short message through a channel members already recognize. Include the new location, who administers it and how to ask for help. Give people the option to join rather than moving personal details and private conversations into a different setting without permission.
 
-Mobile apps provide community access anywhere. iOS and Android applications deliver full Geneva experiences including chat, forums, video, and content libraries. Mobile access ensures community participation continues away from computers, maintaining engagement throughout daily life.
-
-Member profiles enable relationship building. Rich profiles display member interests, activity, achievements, and connections. Members discover shared interests, identify potential connections, and build relationships based on common ground. Profile visibility supports networking and community bonding.
-
-Announcements and pins highlight important content. Creators pin essential information, announcements, and resources ensuring members find critical content despite active discussions. This content prioritization prevents important information from disappearing in busy chat channels.
-
-Search functionality makes community knowledge accessible. Members search across all content types — chats, forums, videos, documents — finding relevant information quickly. This searchability transforms community discussions into discoverable knowledge bases.
-
-The pricing structure scales with community growth. Free tier supports communities under 1,000 members with core features. Pro at $10/month serves communities up to 5,000 members with advanced capabilities. Business at $50/month supports larger communities up to 25,000 members. Enterprise plans provide custom pricing for very large communities.
-
-Integrations connect Geneva with creator tools. The platform integrates with payment processors, email marketing tools, analytics platforms, and other creator infrastructure. These integrations enable Geneva to function within broader creator businesses rather than operating in isolation.
-
-Custom branding maintains creator identity. Communities use custom domains, colors, logos, and branding creating owned community spaces rather than renting space on social platforms. This branding control builds creator brands while providing professional community experiences.
-
-Geneva's limitations center on platform maturity compared to established alternatives. While growing rapidly, Geneva has shorter track record than Discord or traditional forum platforms. Some creators hesitate adopting newer platforms despite feature advantages. The ecosystem of integrations and community resources, while expanding, doesn't match more established platforms.
-
-The creator-focused positioning may not suit all community types. Geneva excels for creators building engaged communities around content and education but provides less value for casual social communities, support forums, or professional networks. Different community types benefit from different platforms.
-
-For users evaluating Geneva, the platform fits creators building engaged communities around content. It fits coaches and educators delivering courses and programs. It fits brands wanting owned community spaces. It fits communities combining chat, forums, and video in one place. It fits creators frustrated with Discord's gaming focus or forum platforms' limitations. Casual social communities, support-focused forums, or organizations needing enterprise features should consider Discord, Circle, or dedicated forum platforms alongside Geneva.
-
-Geneva represents the creator-first community approach — recognizing that creators need community platforms designed for their specific needs rather than adapting general-purpose tools. The platform's combination of chat, forums, video, and content libraries provides comprehensive community infrastructure for creators building engaged audiences. For creators wanting unified community experiences beyond Discord's casual focus or traditional forums' limitations, Geneva provides the modern platform designed specifically for creator community building.`
+Prepare a fresh welcome note, current event details and a small set of reference posts that the organizers are entitled to share. For a paid class or professional association, separately assess membership controls, repeatable course access and record keeping. Those needs can make a dedicated community platform a better fit than a local discovery app. For an informal group, the decisive test is simpler. Can a new member find the next gathering and hear about a last-minute change?`,
+  sources: [
+    { label: 'Geneva website', url: 'https://bumble.com/newsroom/en_US/bumble-launches-new-bff-app-as-people-enter-the-great-frienaissance' },
+  ],
 }

@@ -95,9 +95,10 @@ const previewImage = computed(() =>
 }
 
 .description {
+  font-size: var(--font-size-sm);
   margin-top: var(--space-0-75);
   color: var(--color-text-secondary);
-  line-height: 1.6;
+  line-height: var(--line-height-compact);
 }
 
 @media (max-width: 767px) {

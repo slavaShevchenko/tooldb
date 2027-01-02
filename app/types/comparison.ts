@@ -42,6 +42,8 @@ export interface ComparisonPage {
   description: string
   category: readonly string[]
   date: string
+  updatedAt?: string
+  sources?: { label: string, url: string }[]
   readTime: string
   tools: readonly string[]
   overview: ComparisonTextBlock

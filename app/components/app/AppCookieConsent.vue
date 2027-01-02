@@ -101,7 +101,7 @@ onMounted(() => {
 
 .cookie-consent__description {
   font-size: var(--font-size-sm);
-  line-height: 1.5;
+  line-height: var(--line-height-compact);
   color: var(--color-text-secondary);
 }
 

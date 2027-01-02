@@ -3,7 +3,7 @@
     <LayoutSection
       heading-tag="h1"
       title="Comparisons"
-      description="Compare popular digital tools side by side. Find the best software for your needs with detailed feature comparisons, pros and cons, and expert recommendations."
+      description="Compare how products handle the same job, what you gain with each option and where you might hit a limit."
     >
       <template #action>
         <ComparisonStats />
@@ -45,8 +45,9 @@ const {
 } = usePagination(allComparisons, PAGINATION.comparisons)
 
 const dynamicMetaDescription = useDynamicSeoDescription(paginatedComparisons, {
-  prefix: 'Latest comparisons: ',
-  suffix: '. Compare popular digital tools side by side with detailed feature analysis.'
+  prefix: 'Software comparisons including ',
+  limit: 2,
+  suffix: '.'
 })
 
 const canonical = computed(() => {
@@ -82,12 +83,6 @@ useSeo({
 }
 .section:deep() .action {
   flex: 0 0 max-content;
-}
-.section:deep() .title {
-  font-size: var(--font-size-3xl);
-}
-.section:deep() .description {
-  line-height: 1.8;
 }
 
 .tooldb__grid {

@@ -4,7 +4,7 @@ import type { FooterBrand, FooterLinkGroup } from '~/types/footer'
 
 export const footerBrand: FooterBrand = {
   title: 'ToolDB',
-  description: 'The largest database of digital tools. Find. Compare. Choose.',
+  description: 'Software comparisons, alternatives and practical guides.',
 }
 
 export const footerLinkGroups: FooterLinkGroup[] = [

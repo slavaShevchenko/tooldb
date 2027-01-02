@@ -4,34 +4,11 @@
       <div class="hero__content">
         <ToolHeroInfo :tool="tool" />
 
-        <div class="hero__details">
-          <div class="hero__details-left">
-            <ToolPricingDescription
-              v-if="tool.pricingDescription"
-              :description="tool.pricingDescription"
-            />
+        <ToolOverview :tool="tool">
+          <div class="hero__features-mobile">
+            <ToolFeatures :tool="tool" />
           </div>
-
-          <div class="hero__details-right">
-            <ToolTags
-              v-if="tool.tags.length"
-              :tags="tool.tags"
-            />
-          </div>
-        </div>
-
-        <div class="hero__sidebar-mobile">
-          <HomeTrendingTools
-            v-if="related.tools.length"
-            title="Related Tools"
-            :link="routes.category(related.category.slug)"
-            :tools="related.tools"
-          />
-
-          <ToolFeatures :tool="tool" />
-        </div>
-
-        <ToolOverview :tool="tool" />
+        </ToolOverview>
 
         <div class="tooldb__grid">
           <div class="tooldb__grid-left">
@@ -44,28 +21,26 @@
       </div>
 
       <aside class="hero__sidebar hero__sidebar-wide">
+        <ToolFeatures :tool="tool" />
+
         <HomeTrendingTools
           v-if="related.tools.length"
           title="Related Tools"
           :link="routes.category(related.category.slug)"
           :tools="related.tools"
         />
-
-        <ToolFeatures :tool="tool" />
       </aside>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
-
 import { routes } from '~/constants/routes'
 
-import type { Tool } from '~/types/tool'
+import type { ToolDetails } from '~/types/tool'
 
 interface Props {
-  tool: Tool
+  tool: ToolDetails
 }
 
 const props = defineProps<Props>()
@@ -80,66 +55,50 @@ useAuthorJsonLd()
 </script>
 
 <style scoped lang="scss">
-.hero__sidebar-wide {
-  display: block;
-}
-.hero__sidebar-mobile {
-  display: none;
-}
 .hero {
   padding-top: var(--space-2);
-}
 
-.hero__layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 22rem;
-  gap: var(--space-4);
-  align-items: start;
-}
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 22rem;
+    gap: var(--space-3);
+    align-items: start;
+  }
 
-.tool-info {
-  margin-bottom: var(--space-4);
-}
+  &__content, &__sidebar {
+    min-width: 0;
+  }
 
-.hero__details {
-  display: flex;
-  gap: var(--space-1);
-}
-
-.hero__details-left,
-.hero__details-right {
-  flex: 1 1 0;
-  min-width: 0;
-}
-
-.trending + .section {
-  margin-top: var(--space-3);
-}
-
-@media (max-width: 1199px) {
-  .hero__sidebar-wide {
+  &__features-mobile {
     display: none;
   }
-  .hero__sidebar-mobile {
-    display: block;
-  }
-  .hero__layout {
-    display: block;
-  }
-}
 
-@media (max-width: 1023px) {
-  .hero__layout {
-    grid-template-columns: 1fr;
+  &__content > :deep(.tool-info) {
+    margin-bottom: var(--space-1-5);
   }
 
-  .hero__details {
-    flex-direction: column;
-    gap: 0;
+  &__content > :deep(.tool-platforms) {
+    padding-top: 0;
+    margin-bottom: var(--space-1-5);
   }
 
-  .hero__sidebar {
-    min-height: auto;
+  .tooldb__grid {
+    margin-block: var(--space-2);
+  }
+
+  @media (max-width: 1199px) {
+    &__layout {
+      display: block;
+    }
+
+    &__features-mobile {
+      display: block;
+      margin-top: var(--space-2);
+    }
+
+    &__sidebar-wide > :deep(.section) {
+      display: none;
+    }
   }
 }
 </style>

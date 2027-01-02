@@ -1,7 +1,7 @@
 <template>
   <section class="pricing">
     <h2 class="pricing__title">
-      Pricing
+      Cost considerations
     </h2>
 
     <p class="pricing-description">
@@ -18,18 +18,17 @@ defineProps<{
 
 <style scoped lang="scss">
 .pricing {
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-1-5);
 }
 
 .pricing__title {
   margin-bottom: var(--space-0-5);
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-semibold);
 }
 
 .pricing-description {
   margin: 0;
-  color: var(--color-text-secondary);
-  line-height: 1.6;
+  max-width: var(--text-measure);
 }
 </style>

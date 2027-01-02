@@ -1,21 +1,25 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const borativeworkspaceosContent: ToolContent = {
-  overview: `Borative Workspace OS is a unified shared workspace from Power CM Software that combines tasks, notes, conversations, and planning into a single collaborative environment. The platform addresses the common problem of tool sprawl where teams juggle separate applications for task management, note-taking, communication, and planning — leading to context switching and fragmented information.
+  overview: `A website revision can begin with a phone call, pick up a screenshot in chat, and end with a different developer trying to remember which version the client approved. Borative Workspace OS offers a place to keep those fragments with the work. Its board organizes tasks and subtasks, with assignments and dates for the people responsible. Comments, mentions and attached files give a decision somewhere to live after the conversation moves on.
 
-The core value proposition centers on consolidation without compromise. Rather than forcing teams to choose between specialized tools, Borative Workspace OS delivers competent functionality across all four pillars in one shared space. Tasks live alongside the notes that inform them, conversations happen in context with the work being discussed, and planning views integrate directly with active task lists.
+The product makes the most sense for a small team that already has a reasonably clear way of working. Moving a vague request onto a board will only make the ambiguity visible. The improvement comes from deciding which part is an action, which part is a decision and which part is background for the next person.
 
-Shared workspaces form the foundation of the platform. Teams create dedicated spaces for projects, departments, or workflows, each with its own task lists, note collections, and conversation threads. This organization prevents the chaos of mixing unrelated work in a single space while maintaining the connectivity between related items.
+## A practical way to run a design review
 
-The conversation layer integrates directly with tasks and notes rather than existing as a separate chat application. Team members can discuss specific tasks in threaded conversations attached to those tasks, eliminating the need to search through chat histories to find decisions related to specific work items. This contextual communication reduces miscommunication and keeps discussions tied to relevant work.
+Suppose a customer asks for a new homepage banner before a sale. The designer prepares the crop, the copywriter checks the offer and the developer schedules the change. Put those jobs under one request. Keep the agreed wording and the final image on that request so the person publishing can check them together.
 
-Planning capabilities provide structure beyond simple task lists. Teams can organize work into phases, set milestones, and visualize timelines without switching to separate project management tools. The planning views connect directly to task lists, so progress updates automatically reflect in timeline and milestone tracking.
+Use chat to resolve an urgent question. If the answer changes the offer, record the decision on the task with the new file and mention whoever has the next step. A note that says why the original version was rejected is particularly useful when the customer asks for a similar campaign six months later.
 
-The platform's strength lies in reducing friction between different types of work. When a team member transitions from planning to execution to documentation, they stay in the same environment rather than switching between applications. This continuity reduces cognitive load and keeps information connected across the entire workflow.
+The timeline gives the person coordinating the work another perspective. A set of tasks that looks manageable on a board might reveal two deadlines for the same designer on the same afternoon. That is a good time to renegotiate the sequence.
 
-For small to mid-sized teams, Borative Workspace OS offers a practical alternative to assembling a stack of specialized tools. The platform works best for teams that value simplicity and integration over deep specialization in any single area. Teams needing advanced project management features, sophisticated automation, or enterprise-grade compliance may find the platform's breadth comes at the cost of depth in specific areas.
+## Workspace OS or Project Hub?
 
-The platform's limitations are primarily around advanced features and scalability. Teams requiring complex automation workflows, sophisticated reporting, or enterprise security certifications may need to supplement with specialized tools. The platform excels at bringing core collaboration features together rather than competing with feature-rich specialized applications.
+Borative also offers Project Hub for phases, milestones and dependencies. A team mostly trying to keep track of the next task and the latest conversation could start with Workspace OS alone. Project Hub becomes worth exploring when several streams of work need to converge on a formal handoff.
 
-For teams evaluating Borative Workspace OS, the platform fits organizations wanting to consolidate their collaboration stack without sacrificing basic functionality in any area. It fits teams frustrated by context switching between multiple applications. It fits small to mid-sized teams that need competent collaboration tools without the complexity and cost of enterprise platforms. Teams requiring advanced project management, sophisticated automation, or enterprise features should consider more specialized alternatives.`
+Before importing a backlog, try the sample workspace with a teammate who missed the original meeting. Give them a single question. Which banner can go live, who approved it and what remains to be done? The answer should come from the work record itself, with no private explanation from the project lead.`,
+  sources: [
+    { label: 'Borative Workspace OS product details', url: 'https://www.borative.com/' },
+    { label: 'Borative Workspace OS website', url: 'https://powercm-software.com' },
+  ],
 }

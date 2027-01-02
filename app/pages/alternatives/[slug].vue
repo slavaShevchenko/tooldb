@@ -2,7 +2,7 @@
   <BaseContainer>
     <LayoutSection
       heading-tag="h1"
-      :title="`Best alternatives for ${alternative?.name}`"
+      :title="`Alternatives to ${alternative?.name}`"
       :description="alternative?.description ?? ''"
     > 
       <template #action>
@@ -16,11 +16,17 @@
         </div>
       </template>
 
+      <div v-if="alternative.context" class="context">
+        <p v-for="(text, index) in alternative.context.split(/\n\s*\n/)" :key="index">
+          {{ text }}
+        </p>
+      </div>
+
       <div class="alt-items__wrapper">
         <AlternativesItem
           v-for="alternativeItem in alternative.alternatives"
           :alternative="alternativeItem"
-          :key="alternative.id"
+          :key="alternativeItem.slug"
         />
       </div>
 
@@ -70,13 +76,22 @@ useAlternativesJsonLd(alternative.value.name, alternativeTools.value)
 useAuthorJsonLd()
 
 useSeo({
-  title: `Best ${alternative.value.name} Alternatives in 2026`,
+  title: `${alternative.value.name} alternatives`,
   description: alternative.value.description,
   canonical: `https://tooldb.org/alternatives/${alternative.value.slug}`,
 })
 </script>
 
 <style scoped lang="scss">
+.context {
+  max-width: var(--text-measure);
+  margin-bottom: var(--space-2);
+
+  p + p {
+    margin-top: var(--space-1);
+  }
+}
+
 .section {
   margin-top: var(--space-2);
 }
@@ -88,12 +103,6 @@ useSeo({
 }
 .section:deep() .action {
   flex: 0 0 calc(50% - var(--space-0-5));
-}
-.section:deep() .title {
-  font-size: var(--font-size-3xl);
-}
-.section:deep() .description {
-  line-height: 1.8;
 }
 
 .section:deep() .tool-overview__highlights {
@@ -135,9 +144,6 @@ useSeo({
   }
   .section:deep() .action {
     padding-top: var(--space-2);
-  }
-  .section:deep() .title {
-    font-size: var(--font-size-2xl);
   }
 }
 @media (max-width: 767px) {

@@ -1,23 +1,25 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const flytivyaiknowledgevaultContent: ToolContent = {
-  overview: `Flytivy AI Knowledge Vault is a Windows desktop application from Power CM Software that transforms local files, notes, and documents into a searchable AI-powered knowledge base. The platform addresses the common problem of information fragmentation — valuable knowledge scattered across folders, note-taking apps, PDFs, and documents without effective retrieval mechanisms.
+  overview: `Flytivy AI Knowledge Vault is a Windows application for searching material spread across folders, PDFs and notes. You select local sources and the app prepares information about the files. A dedicated AI Ask panel lets you look for relevant material using a question, while the file view gives you a route back to the documents themselves.
 
-The core value proposition centers on making local information instantly findable through semantic search. Rather than relying on filename searches or manual folder navigation, users query the knowledge vault using natural language questions. The AI understands context and meaning, retrieving relevant information even when exact keywords don't match. A query about "quarterly revenue trends" might surface documents discussing "Q3 financial performance" or "sales growth metrics" because the AI understands these concepts relate.
+That combination is useful when you remember a decision but have forgotten where you made it. An operating system search works well if you know the filename. A question such as “Which supplier agreed to replace damaged stock?” may involve a quotation, an email saved as a PDF and notes from a later call. Finding the right files is only the first part of the job.
 
-Local file integration preserves data sovereignty and privacy. Unlike cloud-based knowledge management systems that require uploading documents to external servers, Flytivy AI Knowledge Vault processes files on the user's Windows machine. Sensitive business documents, confidential client information, and proprietary research never leave the local environment. This approach appeals to professionals in regulated industries, legal practices, healthcare organizations, and anyone handling sensitive information.
+## Working with conflicting documents
 
-The indexing system processes multiple file types including PDFs, Word documents, text files, markdown notes, and common document formats. The AI extracts text content, understands document structure, and creates semantic embeddings that enable intelligent search. Users build a comprehensive knowledge base from their existing file collections without manual data entry or reorganization.
+Take a project folder containing an early proposal, the signed agreement and a change requested after signing. The proposal names a delivery date in April, the agreement says May and a later note suggests June. All three are plausible matches for a question about delivery.
 
-Notes integration extends the platform beyond static documents. Users can add personal observations, meeting notes, research summaries, and ideas that become part of the searchable knowledge base. These notes connect to related documents automatically, creating a rich knowledge graph where personal insights link to supporting evidence. Over time, the vault becomes a personalized knowledge system reflecting the user's expertise and interests.
+Search for the deadline, then open the source behind each result. The date on a file is not necessarily the date a change was approved. Record the decision separately with a reference to the signed document. A later draft may explain why the issue came up without changing the obligation.
 
-Context-aware search distinguishes the platform from simple file search utilities. When querying the vault, the AI considers the user's work context, recent queries, and document relationships to provide relevant results. A consultant researching "client onboarding best practices" might receive results combining their past project notes, industry articles they've saved, and relevant templates — even if none of these documents contain the exact search terms.
+Include a scan, a table and a document whose name tells you little in the trial. A filename match, a recognized line of text and an answer drawn from the right row of a table are different achievements. See which kinds of material are actually searchable in your collection.
 
-The Windows-native approach provides performance advantages for large knowledge bases. Local indexing eliminates network latency, search results appear instantly regardless of vault size, and the application operates smoothly with thousands of documents. For professionals building extensive personal knowledge systems, this responsiveness makes daily use practical rather than frustrating.
+## Local files and AI processing
 
-Offline capability ensures the knowledge vault remains accessible without internet connectivity. Once indexed, the entire knowledge base is searchable offline, making it valuable for travel, remote work locations with poor connectivity, or situations requiring guaranteed access to critical information. This reliability matters for professionals who cannot afford downtime in their knowledge retrieval workflows.
+The publisher describes a local-first vault and says document sync is not required to prepare the collection. Treat the storage of the index and the processing of a question as separate issues. Ask what content is sent for an AI request, how it is retained and how to remove a folder from the index. Use nonconfidential samples until those answers are clear.
 
-The platform's limitations center on collaboration and cloud features. As a personal desktop application, it lacks team sharing, real-time collaboration, and multi-device synchronization found in cloud-based knowledge platforms like Notion or Obsidian Sync. The AI capabilities, while powerful for search, don't extend to advanced reasoning, content generation, or automated knowledge synthesis. Users wanting collaborative knowledge management should consider cloud-based alternatives.
-
-For users evaluating Flytivy AI Knowledge Vault, the platform fits Windows professionals managing large collections of local documents who need intelligent search capabilities. It fits consultants, researchers, and knowledge workers who value data privacy and want local processing of sensitive information. It fits individuals building personal knowledge systems from existing document collections without reorganization effort. Teams needing collaborative knowledge management, multi-device access, or cloud-based features should consider platforms like Notion, Obsidian with sync, or dedicated enterprise knowledge management systems.`
+A shared company knowledge base may still be a better fit for policies that everyone edits in one place. This tool is most relevant when the source material already lives on a Windows computer and the immediate problem is locating evidence you can inspect yourself.`,
+  sources: [
+    { label: 'Flytivy AI Knowledge Vault product details', url: 'https://powercm-software.com/Flytivyknowledgevault/' },
+    { label: 'Flytivy AI Knowledge Vault website', url: 'https://powercm-software.com' },
+  ],
 }

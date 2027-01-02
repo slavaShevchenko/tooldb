@@ -3,31 +3,38 @@
     <div class="hero__layout">
       <div class="hero__content">
         <span class="hero__eyebrow">
-          Discover Digital Tools
+          ToolDB software directory · {{ tools.length }} listings
         </span>
 
         <h1 class="hero__title">
-          Find the best software
-          for your business
+          Compare software and find alternatives
         </h1>
 
         <p class="hero__description">
-          ToolDB is a curated software directory that helps you discover, compare, and choose the best AI tools, SaaS platforms, productivity apps, developer software, marketing solutions, CRM systems, finance tools, and business applications. Explore detailed reviews, key features, pricing, integrations, and expert recommendations to find the right tool for your workflow, team, or business.
+          Browse {{ availableToolCategories.length }} software categories to find project management apps, CRM systems,
+          video editors and AI tools. See how each product works, what affects the cost
+          and which features to try before you switch.
+        </p>
+
+        <p class="hero__example">
+          Has your team outgrown Trello? Browse
+          <NuxtLink :to="routes.alternative('trello')">Trello alternatives</NuxtLink>
+          or <NuxtLink :to="routes.comparison('clickup-vs-asana-vs-trello-vs-jira')">compare ClickUp, Asana, Trello and Jira</NuxtLink>
+          to see how each handles a missed deadline.
         </p>
 
         <HomeSearch />
+
+        <p class="hero__hint">
+          No product in mind? <a href="#ai-search">Describe your task to AI Search</a>.
+        </p>
 
         <HomePopularSearches />
       </div>
 
       <aside class="hero__sidebar">
-        <!-- <HomeTrendingTools
-          title="Trending Tools"
-          :link="routes.tools()"
-          :tools="trendingTools"
-        /> -->
         <LazyHomeTrendingTools
-          title="Trending Tools"
+          title="Explore the catalog"
           :tools="trendingTools"
         />
       </aside>
@@ -36,10 +43,9 @@
 </template>
 
 <script setup lang="ts">
-// Каталог /tools отключён — ссылка «View all» убрана, routes.tools() больше не нужен.
-// import { routes } from '~/constants/routes'
+import { routes } from '~/constants/routes'
 
-const { trendingTools } = useTools()
+const { tools, availableToolCategories, trendingTools } = useTools()
 </script>
 
 <style scoped lang="scss">
@@ -72,14 +78,30 @@ const { trendingTools } = useTools()
 
 .hero__title {
   margin-bottom: var(--space-1-5);
-  font-size: var(--font-size-3xl);
-  line-height: 1.15;
 }
 
 .hero__description {
-  margin-bottom: var(--space-3);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-1);
+}
+
+.hero__example {
+  margin-bottom: var(--space-1-5);
+}
+
+.hero__hint {
+  font-size: var(--font-size-sm);
   color: var(--color-text-secondary);
-  line-height: 1.8;
+}
+
+.hero__content a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: var(--space-0-25);
+}
+
+.hero__content a:hover {
+  color: var(--color-primary-hover);
 }
 
 @media (max-width: 1023px) {
@@ -92,9 +114,4 @@ const { trendingTools } = useTools()
   }
 }
 
-@media (max-width: 723px) {
-  .hero__title {
-    font-size: var(--font-size-2xl);
-  }
-}
 </style>

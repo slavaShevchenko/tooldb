@@ -1,3 +1,4 @@
+import { routes } from '~/constants/routes'
 import { blogPosts } from '~/data/blog'
 import type { BlogPost } from '~/types/blog'
 
@@ -35,6 +36,14 @@ export const useBlog = () => {
     }
   }
 
+  const getGuidesForTool = (slug: string) => {
+    const link = `](${routes.tool(slug)})`
+
+    return getBlogPosts()
+      .filter(post => post.content.some(paragraph => paragraph.includes(link)))
+      .map(post => ({ label: post.title, url: routes.blogPost(post.slug) }))
+  }
+
   const getLatestBlogPosts = (limit = 5, excludedSlug?: string): BlogPost[] =>
     getBlogPosts()
       .filter(post => post.slug !== excludedSlug)
@@ -45,5 +54,6 @@ export const useBlog = () => {
     getBlogPostBySlug,
     getAdjacentBlogPosts,
     getLatestBlogPosts,
+    getGuidesForTool,
   }
 }

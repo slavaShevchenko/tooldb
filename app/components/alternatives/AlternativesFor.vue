@@ -5,7 +5,7 @@
       class="tool-alternatives"
     >
       <h2 class="tool-alternatives__title">
-        {{ toolName }} is listed as an alternative to:
+        Guides featuring {{ toolName }} as an alternative
       </h2>
 
       <div class="tool-alternatives__buttons">
@@ -26,7 +26,7 @@
       class="tool-comparisons"
     >
       <h2 class="tool-comparisons__title">
-        {{ toolName }} is compared in:
+        Compare {{ toolName }}
       </h2>
 
       <div class="tool-comparisons__buttons">
@@ -86,7 +86,7 @@ const formatComparisonTitle = (slug: string): string => {
 .tool-relationships {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-1-5);
 }
 
 .tool-alternatives__title,

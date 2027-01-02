@@ -52,7 +52,7 @@ const { breadcrumbs } = useBreadcrumbs()
 .breadcrumbs__item {
   display: flex;
   align-items: center;
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 
 .breadcrumbs__item:not(:last-child)::after {

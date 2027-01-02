@@ -81,7 +81,6 @@ useSeo({
 <style lang="scss" scoped>
 .tools__header {
   margin-top: var(--space-2);
-  font-size: var(--font-size-3xl);
 }
 
 .section {
@@ -93,10 +92,6 @@ useSeo({
   margin-bottom: var(--space-3);
 }
 
-.section:deep() > .header .content .description {
-  line-height: 1.8;
-}
-
 .tooldb__grid {
   margin-bottom: var(--space-2);
 }
@@ -104,7 +99,6 @@ useSeo({
 @media (max-width: 991px) {
   .tools__header {
     margin-top: var(--space-2);
-    font-size: var(--font-size-2xl);
   }
 
   .section:deep() > .header {

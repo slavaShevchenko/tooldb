@@ -1,33 +1,24 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const heightContent: ToolContent = {
-  overview: `Height represents the next evolution in project management — an AI-native platform that autonomously handles routine project management tasks, updates, and organization while maintaining team visibility and control. The platform serves modern teams drowning in project management overhead, using AI to reduce manual work while keeping humans in control of important decisions.
+  overview: `Height was a project management application. Airbyte’s connector documentation records that Height and its public API went offline on September 24, 2025. An old Height source configured in a data pipeline cannot resume syncing simply because someone reconnects the account. The application that supplied the data has gone away.
 
-The AI-native philosophy transforms project management. Unlike traditional tools adding AI features to existing paradigms, Height was built from inception with AI handling routine project management work. The AI automatically organizes tasks, updates statuses based on activity, prioritizes work based on context, and maintains project hygiene without manual intervention. This approach reduces the project management tax that consumes team time.
+This creates a subtle problem for teams with historical reports. A chart drawn from a warehouse can continue loading every morning even when the last source record arrived months ago. The report looks current because the dashboard refreshed. The underlying work may have been happening in another application all along.
 
-Autonomous organization eliminates manual sorting. Height's AI automatically categorizes incoming tasks, assigns appropriate labels, suggests project placement, and organizes work based on content analysis and team patterns. This automation eliminates the manual organization work that consumes project manager time while ensuring consistent organization across projects.
+## Find the last trustworthy date
 
-Intelligent status updates reflect actual progress. Rather than requiring team members manually updating task statuses, Height's AI monitors activity — code commits, document edits, comments, and other signals — and updates task statuses automatically based on detected progress. This automation ensures project plans reflect reality without manual status maintenance.
+Open the sync history and identify the last successful run for each connection. Compare that date with the most recent task update in the destination. A connection that stopped working before Height closed may have an earlier cutoff than the date in the announcement. Record both dates where the reporting team can find them.
 
-Automatic prioritization surfaces important work. Height's AI analyzes task urgency, importance, dependencies, and deadlines to suggest priorities and surface items requiring attention. This intelligent prioritization helps teams focus on what matters most without manually evaluating entire task backlogs constantly.
+Next, list the places that refer to Height task IDs. A support ticket might link to an issue, a commit message might mention a task number and a weekly report might join work to a customer account. Keep those identifiers in a separate field or mapping file when importing a saved export. Replacing them everywhere with new numbers makes historical references difficult to follow.
 
-Modern interface supports contemporary workflows. Height's clean, fast interface reflects modern design sensibilities with keyboard shortcuts, command palette, and rapid navigation. This contemporary design serves teams accustomed to modern tools like Linear and Notion rather than dated project management interfaces.
+If your organization retained a warehouse copy, inspect what it contains before promising a full reconstruction. A table of tasks can preserve titles, status and owners while leaving out comments, files or the order in which the status changed.
 
-Flexible organization adapts to team needs. Height supports lists, boards, and timeline views with drag-and-drop organization. Teams choose views matching their workflow preferences while AI maintains consistency across different representations.
+## Rebuilding the active queue
 
-Real-time collaboration enables team coordination. Multiple team members work simultaneously with live updates, comments, mentions, and activity feeds. This real-time collaboration ensures teams stay synchronized without manual refresh or update checking.
+Start with unfinished work that people still recognize. Ask each owner to confirm the next action and whether the task has already been completed elsewhere. Importing every open item from a stale snapshot can create a second backlog of work the team finished long ago.
 
-Templates accelerate common project types. Height provides templates for product launches, marketing campaigns, software releases, and other common project types. Templates include structure, tasks, and automation that teams customize rather than building from scratch.
-
-Search functionality finds information quickly. Full-text search across tasks, comments, and documents with filtering by various criteria ensures teams find relevant information regardless of project size or history length.
-
-The pricing structure serves different team scales. Free tier provides basic features for small teams starting without cost. Standard at $12/user/month adds AI automation and advanced features for growing teams. Pro at $24/user/month provides enhanced AI capabilities and priority support. Enterprise plans serve large organizations with custom requirements.
-
-Height's limitations center on platform maturity and AI trust building. As a newer platform, Height has shorter track record and smaller ecosystem than established players like Asana or Monday.com. Additionally, teams might initially distrust AI making project management decisions, requiring time to build confidence in autonomous organization and prioritization.
-
-The AI-first approach requires adaptation. Teams accustomed to manual project management control might find Height's autonomous approach unsettling initially, requiring mindset shift from controlling every detail to overseeing AI-managed projects with human intervention for important decisions.
-
-For users evaluating Height, the platform fits modern teams wanting AI-powered project management. It fits teams drowning in project management overhead. It fits organizations valuing automation over manual control. It fits teams comfortable with AI making routine decisions. It fits companies wanting contemporary project management experience. Teams needing extensive manual control, preferring established platforms, or requiring extensive integrations should consider Asana, Monday.com, or Linear alongside Height.
-
-Height represents the autonomous project management approach — recognizing that much project management work is routine overhead that AI can handle while humans focus on important decisions. The platform's combination of AI automation, modern interface, and team collaboration serves teams wanting project management that works for them rather than requiring constant attention. For modern teams tired of project management overhead consuming productive time, Height provides the AI-native platform that reduces manual work while maintaining visibility and control over what matters.`
+For reporting, decide which milestones in the new application correspond to the old ones. An issue marked complete after engineering review may still need customer acceptance. If that distinction changed during the move, annotate the break in the chart. The goal is to preserve a reliable account of past work while giving the team one current place to plan what happens next.`,
+  sources: [
+    { label: 'Height website', url: 'https://docs.airbyte.com/integrations/sources/height' },
+  ],
 }

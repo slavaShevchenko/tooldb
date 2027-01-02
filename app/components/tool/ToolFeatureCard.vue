@@ -3,7 +3,7 @@
     <div class="feature-card__icon">
       <BaseIcon
         :name="icon"
-        :size="32"
+        :size="22"
         :color="'var(--color-surface)'"
       />
     </div>
@@ -43,13 +43,15 @@ defineProps<{
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
+  width: var(--space-2-5);
+  height: var(--space-2-5);
   border-radius: var(--radius-md);
   background: linear-gradient(135deg, var(--color-secondary-75) 0%, var(--color-primary-75) 100%) border-box;
 }
 
 .feature-card__title {
+  line-height: var(--line-height-heading);
+  overflow-wrap: anywhere;
   margin-bottom: var(--space-0-25);
   font-size: var(--font-size-lg);
 }
@@ -57,6 +59,6 @@ defineProps<{
 .feature-card__description {
   font-size: var(--font-size-sm);
   color: var(--color-text-secondary);
-  line-height: 1.25;
+  line-height: var(--line-height-compact);
 }
 </style>

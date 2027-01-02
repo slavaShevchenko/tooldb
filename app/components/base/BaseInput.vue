@@ -13,6 +13,7 @@
       v-model="model"
       :type="type"
       :placeholder="placeholder"
+      :aria-label="ariaLabel"
       :disabled="disabled"
       class="field"
       @focus="isFocused = true"
@@ -34,6 +35,7 @@ withDefaults(
   defineProps<{
     type?: string
     placeholder?: string
+    ariaLabel?: string
     disabled?: boolean
     variant?: 'default' | 'transparent'
   }>(),
@@ -50,6 +52,7 @@ const isFocused = ref(false)
 
 <style scoped lang="scss">
 .input {
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: var(--space-0-75);
@@ -76,6 +79,7 @@ const isFocused = ref(false)
 }
 
 .field {
+  min-width: 0;
   flex: 1;
   background: transparent;
   border: none;

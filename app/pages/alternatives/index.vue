@@ -2,8 +2,8 @@
   <BaseContainer>
     <LayoutSection
       heading-tag="h1"
-      title="Find the Best Alternatives to Popular Software"
-      description="Compare top-rated alternatives to the tools you already use. Whether you're looking to save money, find better features, or switch to a simpler solution — we help you discover the right software for your needs."
+      title="Software alternatives"
+      description="Start with the product you use today. Compare possible replacements and check what you would need to move."
     >
       <template #action>
         <AlternativeStats />
@@ -48,8 +48,8 @@ const {
 } = usePagination(sortedAlternatives, PAGINATION.alternatives)
 
 const dynamicMetaDescription = useDynamicSeoDescription(paginatedAlternatives, {
-  prefix: 'Compare top-rated alternatives to ',
-  suffix: '. Find better pricing, features, and the right replacement for your team.',
+  prefix: 'Explore alternatives to ',
+  suffix: '. Compare what changes when you switch.',
   key: 'name'
 })
 
@@ -97,12 +97,6 @@ useSeo({
 }
 .section:deep() .action {
   flex: 0 0 max-content;
-}
-.section:deep() .title {
-  font-size: var(--font-size-3xl);
-}
-.section:deep() .description {
-  line-height: 1.8;
 }
 
 .tooldb__grid {

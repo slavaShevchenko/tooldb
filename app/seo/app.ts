@@ -7,7 +7,7 @@ export const appSeo = {
   defaultTitle: 'ToolDB — Compare Digital Tools & Find Alternatives',
 
   defaultDescription:
-    'Discover, compare and choose the best digital tools. Find the right software for your needs with structured reviews and alternatives — free, no signup.',
+    'Browse software by task, compare products side by side and find alternatives to the apps you already use.',
 
   defaultImage: '/images/og/default.png',
 } as const

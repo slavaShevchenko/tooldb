@@ -42,9 +42,8 @@ const props = withDefaults(defineProps<{
   display: flex;
   align-items: flex-start;
   gap: var(--space-0-5);
-  font-family: var(--font-family-heading);
-  letter-spacing: 1px;
-  line-height: 1.6;
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-compact);
 }
 
 .tool-overview__highlights li .iconify {

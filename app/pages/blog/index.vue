@@ -3,7 +3,7 @@
     <LayoutSection
       heading-tag="h1"
       title="Blog"
-      description="Practical guides, comparisons and tips for choosing, evaluating and getting the most out of digital tools. Whether you're switching from an expensive platform, comparing options for your team, or just exploring what's out there — our articles help you make informed decisions faster. Updated regularly by our team."
+      description="Bring a real project to your next software trial. These guides suggest what to test, what to ask and where costs can creep in."
     >
       <BlogList :posts="paginatedPosts" />
 
@@ -32,8 +32,9 @@ const {
 } = usePagination(allPosts, PAGINATION.blog)
 
 const dynamicMetaDescription = useDynamicSeoDescription(paginatedPosts, {
-  prefix: 'Latest articles: ',
-  suffix: '. Practical guides, comparisons and tips for choosing digital tools.'
+  prefix: 'Software guides including ',
+  limit: 2,
+  suffix: '.'
 })
 
 const canonical = computed(() => {
@@ -75,12 +76,6 @@ useSeo({
 }
 .section:deep() .content {
   flex: 0 0 75%;
-}
-.section:deep() .content .title {
-  font-size: var(--font-size-3xl);
-}
-.section:deep() .content .description {
-  line-height: 1.8;
 }
 
 @media (max-width: 991px) {

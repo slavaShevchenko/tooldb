@@ -51,35 +51,22 @@ export const useSeo = ({
     unref(canonical) || `${config.public.siteUrl}${route.path}`,
   )
 
-  const seoDescription = computed(() => {
-    const text = unref(description)
-    if (text.length <= 160) return text
-    const truncated = text.slice(0, 160)
-    const lastSpace = truncated.lastIndexOf(' ')
-    return lastSpace > 0 ? truncated.slice(0, lastSpace) : truncated
-  })
-
-  const truncatedTitle = computed(() => {
-    const text = seoTitle.value
-    if (text.length <= 60) return text
-    const truncated = text.slice(0, 60)
-    const lastSpace = truncated.lastIndexOf(' ')
-    return lastSpace > 0 ? truncated.slice(0, lastSpace) : truncated
-  })
+  const seoDescription = computed(() => unref(description))
+  const socialImage = computed(() => new URL(unref(image), config.public.siteUrl).href)
 
   useSeoMeta({
-    title: () => truncatedTitle.value,
+    title: () => seoTitle.value,
     description: () => seoDescription.value,
     ogTitle: () => seoTitle.value,
     ogDescription: () => seoDescription.value,
     ogSiteName: appSeo.siteName,
-    ogImage: () => unref(image),
+    ogImage: () => socialImage.value,
     ogUrl: () => canonicalUrl.value,
     ogType: () => unref(type),
     twitterCard: 'summary_large_image',
     twitterTitle: () => seoTitle.value,
     twitterDescription: () => seoDescription.value,
-    twitterImage: () => unref(image),
+    twitterImage: () => socialImage.value,
     robots: () => unref(robots),
   })
 

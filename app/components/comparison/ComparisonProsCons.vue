@@ -80,6 +80,7 @@
             View Details <span>→</span>
           </BaseButton>
           <BaseButton
+            v-if="!getTool(item.slug)?.status"
             :href="getToolVisitUrl(item.slug)"
             target="_blank"
             variant="primary"
@@ -198,7 +199,7 @@ const getToolVisitUrl = (slug: string): string => {
   align-items: flex-start;
   gap: var(--space-0-5);
   font-size: var(--font-size-sm);
-  line-height: 1.5;
+  line-height: var(--line-height-compact);
 }
 .pros-list li .iconify,
 .cons-list li .iconify {

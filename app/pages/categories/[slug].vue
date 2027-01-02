@@ -2,7 +2,7 @@
   <BaseContainer>
     <LayoutSection
       heading-tag="h1"
-      :title="category?.name ?? 'Category not found'"
+      :title="categoryTitle"
       :description="category?.descriptionFull ?? ''"
     >
       <template v-if="category">
@@ -26,8 +26,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
-import { useRoute } from '#imports'
+import { categoryTitles } from '~/seo/categories'
 
 const route = useRoute()
 
@@ -66,10 +65,14 @@ if (!category.value) {
   })
 }
 
+const categoryTitle = computed(() =>
+  category.value ? categoryTitles[category.value.slug] : 'Category not found',
+)
+
 useSeo({
-  title: `${category.value.name} Tools`,
-  description: category.value.descriptionFull,
-  canonical: `https://tooldb.org/categories/${category.value.slug}`,
+  title: computed(() => categoryTitle.value + ' | ToolDB'),
+  description: computed(() => category.value?.description ?? ''),
+  canonical: computed(() => 'https://tooldb.org/categories/' + category.value?.slug),
 })
 </script>
 
@@ -83,12 +86,6 @@ useSeo({
   }
   .section:deep() > .header .content {
     flex: 0 0 75%;
-  }
-  .section:deep() > .header .content .title {
-    font-size: var(--font-size-3xl);
-  }
-  .section:deep() > .header .content .description {
-    line-height: 1.8;
   }
 
   .tooldb__grid {

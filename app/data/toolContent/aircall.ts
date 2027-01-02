@@ -1,13 +1,22 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const aircallContent: ToolContent = {
-  overview: `Aircall is an AI-powered cloud phone system designed for sales and customer support teams that need calling tightly integrated with their existing workflows. The platform connects natively with 250+ tools including HubSpot, Salesforce, Zendesk, Intercom, and Pipedrive, automatically logging every call with full context so reps never have to enter data manually. This depth of integration is Aircall's primary differentiator — it treats calling as a data layer within your revenue stack rather than a standalone telephony service.
+  overview: `Try transferring a caller from sales to support during a busy period. The person taking over should see enough context to continue without asking for the same details again. Repeat after closing time to hear what the caller experiences.
 
-The Power Dialer automates outbound sequences with local presence numbers, voicemail detection, and voicemail drop. Reps work through lists without manual dialing, and the system handles disconnected numbers and busy signals automatically. Teams typically report 2-3x more connected calls per hour compared to manual dialing. For outbound-heavy sales teams, this alone can justify the investment.
+## How Aircall works
 
-AI Conversation Intelligence provides automatic transcription, call summaries, sentiment analysis, and coaching suggestions after every call. Managers can review highlights without listening to full recordings and surface specific moments for training. The AI Assist add-on adds real-time suggestions during live calls, while AI Assist Pro includes advanced conversation analytics and automated follow-up drafting.
+Aircall gives a team business phone numbers and a way to route incoming calls to the right people. A sales desk might work through a list with the Power Dialer. A support desk has a different priority. A colleague answering the next call needs the history behind a ticket before asking the customer to repeat their story.
 
-Analytics dashboards provide real-time visibility into call volume, connect rates, average handle time, first response time, and CSAT scores. Custom reports can be built without technical expertise, and the Analytics+ add-on unlocks forecasting, trend detection, and benchmark comparisons. For data-driven teams optimizing call operations, these metrics provide the feedback loop necessary for continuous improvement.
+## What to put in the call record
 
-Aircall supports omnichannel communication with WhatsApp integration, SMS capabilities, and email routing alongside voice. Setup is fast — most teams are operational within hours through a self-service interface without IT involvement. Pricing starts at $30/user/month for Essentials with a 3-user minimum, scaling to $50/user/month for Professional with advanced reporting and AI features.`
+Try a call where the customer corrects a delivery date halfway through the conversation. Compare the final agreement with the notes that reach the CRM. If you use an automatic summary, have the person who took the call confirm the dates and any promises before assigning follow-up work.
+
+## The call that arrives twice
+
+A customer rings sales, gets disconnected and calls the support number. The second agent needs the name of the first colleague, the promise they made and a way to resume the conversation. Rehearse this with two real extensions and a sample contact.
+
+Inspect the customer record afterwards. Separate entries for the two numbers can make one unresolved inquiry look like two unrelated calls.`,
+  sources: [
+    { label: 'Aircall website', url: 'https://aircall.io' },
+  ],
 }

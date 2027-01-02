@@ -26,17 +26,8 @@
 
       <div class="footer">
         <span class="pricing">
-          {{ tool.pricing }}
+          {{ tool.status ?? 'View details →' }}
         </span>
-
-        <!-- <span class="rating">
-          <BaseIcon
-            name="star"
-            :size="20"
-            :color="'var(--color-secondary)'"
-          />
-          {{ tool.rating }}
-        </span> -->
       </div>
     </NuxtLink>
   </article>
@@ -121,7 +112,7 @@ const cardLogo = computed(() =>
   margin-top: var(--space-0-5);
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
-  line-height: 1.3;
+  line-height: var(--line-height-compact);
 }
 
 .footer {
@@ -130,14 +121,8 @@ const cardLogo = computed(() =>
   align-items: end;
 }
 
-.pricing,
-.rating {
+.pricing {
   font-size: var(--font-size-sm);
   color: var(--color-text-secondary);
-}
-.rating {
-  display: flex;
-  align-items: center;
-  gap: var(--space-0-25);
 }
 </style>

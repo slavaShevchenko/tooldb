@@ -78,6 +78,7 @@
     </div>
     <div class="alt-item__actions">
       <BaseButton
+        v-if="!tool.status"
         :href="tool.affiliateUrl ?? tool.website"
         target="_blank"
         size="md"
@@ -146,7 +147,7 @@ const getCategoryName = (slug: string) => {
 .alt-item__info-text {
   margin-bottom: var(--space-1);
   font-size: var(--font-size-sm);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 .alt-item__small-header {
   margin-bottom: var(--space-0-5);
@@ -156,7 +157,7 @@ const getCategoryName = (slug: string) => {
 }
 .alt-item__best-for-text {
   font-size: var(--font-size-sm);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
 }
 .alt-item__strengths {
   flex: 1 1 auto;
@@ -169,7 +170,7 @@ const getCategoryName = (slug: string) => {
 }
 .alt-item__overview-text {
   font-size: var(--font-size-sm);
-  line-height: 1.6;
+  line-height: var(--line-height-compact);
   display: -webkit-box;
   -webkit-line-clamp: 6;
   -webkit-box-orient: vertical;
@@ -192,7 +193,7 @@ const getCategoryName = (slug: string) => {
 .alt-item__strengths:deep()  .tool-overview__highlights li {
   font-family: var(--font-family);
   font-size: var(--font-size-sm);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
   letter-spacing: normal;
 }
 .alt-item__strengths:deep()  .tool-overview__highlights li + li {

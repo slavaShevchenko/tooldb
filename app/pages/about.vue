@@ -3,49 +3,37 @@
     <LayoutSection
       heading-tag="h1"
       title="About ToolDB"
-      description="A curated catalog of digital tools to help you find the right software for your needs."
+      description="A software directory created by Slava Shevchenko."
     >
       <div class="about-page">
         <section>
-          <h2>What is ToolDB</h2>
+          <h2>What you can do here</h2>
           <p>
-            ToolDB is a curated catalog of digital tools designed to help
-            professionals, teams and businesses discover, compare and choose
-            the right software. We research each tool thoroughly so you can
-            make informed decisions without spending hours reading scattered
-            reviews and feature lists.
+            Start with a product you already use. Its page lists related tools.
+            Comparisons put several options side by side, while the alternatives
+            section focuses on what you might change by switching.
           </p>
         </section>
 
         <section>
-          <h2>Why we built it</h2>
+          <h2>How to read a listing</h2>
           <p>
-            Choosing software is hard. There are thousands of tools across
-            dozens of categories, each with different pricing models, feature
-            sets and integration options. We created ToolDB to cut through
-            the noise and provide clear, structured information that helps
-            you find what actually works for your situation.
+            ToolDB uses AI to help draft and edit product descriptions.
+            Coverage varies by product. A listing alone does not mean someone
+            at ToolDB has tested the software. Where a guide suggests a trial
+            task, you can run it with your own files and team.
+          </p>
+          <p>
+            Plans, regional availability and limits can change. Check the
+            vendor’s current terms before moving data or buying a subscription.
           </p>
         </section>
 
         <section>
-          <h2>How we evaluate tools</h2>
+          <h2>How ToolDB earns money</h2>
           <p>
-            Every tool in our catalog goes through a structured evaluation
-            process. We analyze features, pricing structures, platform
-            availability, integration capabilities and real user feedback.
-            Our goal is to present accurate, unbiased information that
-            reflects how each tool performs in practice, not just what
-            marketing pages claim.
-          </p>
-        </section>
-
-        <section>
-          <h2>Our editorial standards</h2>
-          <p>
-            We maintain strict editorial independence. Affiliate relationships
-            do not influence which tools we include, how we describe them or
-            what we recommend. You can learn more about our business model on our
+            ToolDB offers paid listings and link placements. Some links can
+            also earn a commission. For details, see the
             <NuxtLink :to="routes.affiliateDisclosure()">
               affiliate disclosure page
             </NuxtLink>.
@@ -53,27 +41,12 @@
         </section>
 
         <section>
-          <h2>Growing the catalog</h2>
-          <p>
-            ToolDB is continuously growing. Our editorial team independently
-            researches the software market and discovers promising tools to
-            include in our catalog. We regularly update existing entries when
-            features or pricing change and expand into new categories.
-          </p>
-          <p>
-            As new products gain popularity and recognition, they may be
-            discovered and added to ToolDB through our editorial research.
-          </p>
-        </section>
-
-        <section>
           <h2>Contact</h2>
           <p>
-            Have questions or feedback? Visit our
+            Found an error? Send the page URL and a link to the current product documentation through our
             <NuxtLink :to="routes.contact()">
               contact page
-            </NuxtLink>
-            to get in touch.
+            </NuxtLink>.
           </p>
         </section>
 
@@ -95,9 +68,7 @@
                 Frontend Developer & Creator of ToolDB
               </p>
               <p class="about-author__bio">
-                Frontend developer with 10+ years of experience building web applications
-                and evaluating digital tools daily. I created ToolDB because I was tired
-                of spending hours comparing software across dozens of tabs.
+                Slava is a frontend developer with more than ten years of experience building web applications. He created and maintains ToolDB.
               </p>
               <div class="about-author__links">
                 <a
@@ -120,7 +91,7 @@
         </section>
 
         <p class="about-page__updated">
-          Last updated: December 8, 2026
+          Last updated: January 1, 2027
         </p>
       </div>
     </LayoutSection>
@@ -134,6 +105,11 @@ import { appSeo, aboutSeo } from '~/seo'
 definePageMeta({
   breadcrumb: 'About',
 })
+
+useBreadcrumbJsonLd([
+  { name: 'Home', url: '/' },
+  { name: 'About', url: '/about' },
+])
 
 useSeo({
   title: aboutSeo.title,
@@ -167,8 +143,7 @@ h2 {
 p {
   margin: 0 0 var(--space-1);
 
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  line-height: var(--line-height-body);
 }
 
 a {
@@ -214,7 +189,7 @@ a {
 .about-author__bio {
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
-  line-height: 1.6;
+  line-height: var(--line-height-compact);
   margin-bottom: var(--space-1);
 }
 

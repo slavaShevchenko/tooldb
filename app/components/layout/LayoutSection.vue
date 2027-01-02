@@ -25,10 +25,11 @@
         </component>
 
         <p
-          v-if="description"
+          v-for="paragraph in description?.split('\n\n').filter(Boolean)"
+          :key="paragraph"
           class="description"
         >
-          {{ description }}
+          {{ paragraph }}
         </p>
       </div>
 
@@ -79,9 +80,10 @@ withDefaults(defineProps<{
   gap: var(--space-0-75);
 
   margin-bottom: var(--space-0-5);
+}
 
+h2.title {
   font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-bold);
 }
 
 .icon {
@@ -100,8 +102,8 @@ withDefaults(defineProps<{
 }
 
 .description {
+  max-width: var(--text-measure);
   margin-top: var(--space-1);
-  color: var(--color-text-secondary);
 }
 
 .action {

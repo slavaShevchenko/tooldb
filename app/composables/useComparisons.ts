@@ -11,7 +11,9 @@ export const useComparisons = () => {
     comporisonPosts.find(comparison => comparison.slug === slug)
 
   const getComparisonTools = (slugs: string[]): Tool[] =>
-    tools.filter(tool => slugs.includes(tool.slug))
+    slugs
+      .map(slug => tools.find(tool => tool.slug === slug))
+      .filter((tool): tool is Tool => Boolean(tool))
 
   const getComparisonSlugsByToolSlug = (toolSlug: string): string[] =>
     comporisonPosts
@@ -30,6 +32,7 @@ export const useComparisons = () => {
         comparison: c,
         matchCount: c.category.filter(cat => currentCategories.has(cat)).length
       }))
+      .filter(item => item.matchCount > 0)
       .sort((a, b) => b.matchCount - a.matchCount)
       .slice(0, limit)
       .map(item => item.comparison)

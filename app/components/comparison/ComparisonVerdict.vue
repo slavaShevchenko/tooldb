@@ -61,7 +61,7 @@ defineProps<{
     var(--color-primary) 0%,
     var(--color-secondary) 100%
   );
-  color: var(--color-surface);
+  color: var(--color-on-primary);
 }
 
 .verdict-icon {
@@ -79,14 +79,14 @@ defineProps<{
   margin-bottom: var(--space-1);
   font-size: var(--font-size-2xl);
   font-weight: var(--font-weight-bold);
-  color: var(--color-surface);
+  color: var(--color-on-primary);
 }
 
 .verdict-description {
   max-width: 700px;
   margin-bottom: var(--space-1-5);
   font-size: var(--font-size-lg);
-  line-height: 1.6;
+  line-height: var(--line-height-body);
   opacity: 0.95;
 
   a {

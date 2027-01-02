@@ -22,7 +22,9 @@
   --color-surface-secondary: #f3f4f6;
 
   --color-text: #111827;
-  --color-text-secondary: #6b7280;
+  --color-text-body: #475569;
+  --color-text-secondary: #535f72;
+  --color-on-primary: #ffffff;
 
   --color-border: #e5e7eb;
   --color-border-hover: #d1d5db;
@@ -57,6 +59,11 @@
   --font-size-xl: 1.5rem;
   --font-size-2xl: 2rem;
   --font-size-3xl: 3rem;
+
+  --line-height-heading: 1.25;
+  --line-height-body: 1.7;
+  --line-height-compact: 1.5;
+  --text-measure: 74ch;
 
   --font-weight-regular: 400;
   --font-weight-medium: 500;

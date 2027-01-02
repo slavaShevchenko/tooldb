@@ -69,7 +69,7 @@ import { footerBrand, footerLinkGroups } from '~/data/footer'
 .description {
   max-width: 300px;
   color: var(--color-text-secondary);
-  line-height: 1.7;
+  line-height: var(--line-height-body);
 }
 
 .navigation {

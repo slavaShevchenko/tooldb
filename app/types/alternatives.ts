@@ -10,6 +10,7 @@ export interface AlternativePage {
   name: string
   toolDescription: string
   description: string
+  context?: string
   logo: string
   categories: string[]
   alternatives: AlternativeItem[]

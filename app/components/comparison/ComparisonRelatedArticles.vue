@@ -1,8 +1,5 @@
 <template>
-  <LayoutSection
-    title="Related comparisons"
-    description="Explore more tool comparisons to find the perfect solution for your needs."
-  >
+  <LayoutSection title="Related comparisons">
     <ComparisonGrid :comparisons="relatedComparisons" />
   </LayoutSection>
 </template>
@@ -14,9 +11,3 @@ defineProps<{
   relatedComparisons: ComparisonPage[]
 }>()
 </script>
-
-<style scoped lang="scss">
-:deep(.layout-section__description) {
-  line-height: 1.4;
-}
-</style>

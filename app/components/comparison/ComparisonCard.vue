@@ -102,14 +102,14 @@ const getCategoryName = (slug: string): string =>
   margin-bottom: var(--space-0-75);
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-semibold);
-  line-height: 1.3;
+  line-height: var(--line-height-heading);
 }
 
 .card-description {
   flex: 1;
   margin-bottom: var(--space-1);
   color: var(--color-text-secondary);
-  font-size: var(--font-size-xs);
-  line-height: 1.4;
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-compact);
 }
 </style>

@@ -1,31 +1,20 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const autopilotContent: ToolContent = {
-  overview: `Autopilot (now part of Ortto) established itself as a visual marketing automation platform enabling marketers to create sophisticated customer journeys through intuitive drag-and-drop workflows. The platform serves marketing teams wanting to automate multi-channel communication — email, SMS, in-app messages, and direct mail — without requiring technical expertise or developer resources.
+  overview: `Autopilot used a visual canvas to show how a contact moved from an event to a message. The name still appears in campaign notes, agency handovers and integration guides. Ortto is the current place to investigate the product family. Start with the actual behavior of a working campaign, because the names of individual controls tell only part of the story.
 
-The visual journey builder makes automation accessible. Autopilot's drag-and-drop interface enables marketers creating complex customer journeys visually, connecting triggers, conditions, delays, and actions without coding. This visual approach enables non-technical marketers building automation that previously required developer assistance or technical marketing platforms.
+## What to keep from an Autopilot journey
 
-Multi-channel communication unifies customer touchpoints. Autopilot combines email, SMS, in-app messages, push notifications, and even direct mail in single customer journeys. Marketers orchestrate cross-channel experiences where email non-openers receive SMS follow-ups, website visitors get retargeting emails, and high-value customers receive physical mail — all within unified workflows.
+A customer joins a trial on Friday, receives a welcome message and books a call on Monday. The campaign needs to know the difference between a person who has booked and someone who has simply opened the invitation. In a handover, record where that event comes from and how long it takes to arrive. A nightly import could leave a morning reminder in the queue.
 
-Smart segments update dynamically based on behavior. Rather than static lists, Autopilot's segments automatically update as contacts meet criteria — website visits, email engagement, purchase behavior, or custom attributes. This dynamic segmentation ensures messages reach relevant audiences based on current behavior rather than historical data.
+Someone taking over an old Autopilot campaign should start with the entry conditions and exclusions. Names in an old diagram can outlive the fields or integrations they refer to.
 
-Behavioral triggers enable timely communication. Autopilot triggers journeys based on user actions — signing up, abandoning carts, completing purchases, visiting pricing pages, or any tracked event. This event-driven approach ensures messages arrive when most relevant, improving engagement through contextual timing.
+## Rebuilding a journey
 
-Personalization creates individual experiences. Autopilot enables personalizing messages with contact attributes, behavioral data, and dynamic content blocks. Each recipient receives tailored communication based on their profile and actions, improving relevance and engagement compared to generic broadcasts.
+Draw the shortest successful path first. Then add the people who should leave it early, such as a buyer, a person who unsubscribed or a customer already talking to support. Keep the copy alongside the rule that selects it. A folder of exported emails rarely explains which version went to which reader.
 
-A/B testing optimizes journey performance. Marketers test different message variations, timing, and journey paths to identify optimal approaches. This testing capability enables continuous improvement based on data rather than assumptions.
-
-Integration ecosystem connects customer data. Autopilot integrates with CRM systems, e-commerce platforms, analytics tools, and business applications, enabling journeys triggered by data across systems. A Salesforce opportunity stage change might trigger onboarding emails, or Shopify purchases might trigger post-purchase sequences.
-
-Analytics measure journey effectiveness. Autopilot tracks journey performance including enrollment, completion rates, channel engagement, and conversion metrics. This visibility enables understanding which journeys drive results and where optimization opportunities exist.
-
-The pricing structure scales with contact volume. Starter at $149/month handles 2,500 contacts for growing businesses. Growth at $299/month supports 10,000 contacts for scaling companies. Pro at $599/month serves 25,000 contacts for established businesses. Enterprise plans provide custom pricing for large organizations. Contact-based pricing aligns costs with database size.
-
-Autopilot's limitations center on complexity for simple needs and contact-based pricing at scale. The comprehensive automation capabilities might exceed needs of businesses wanting simple email newsletters without journey complexity. Additionally, contact-based pricing becomes expensive for companies with large databases sending infrequent communications.
-
-The visual approach, while accessible, has limits for complex logic. Extremely complex conditional logic might require workarounds that traditional programming-based automation handles more elegantly, though visual approach serves most marketing needs effectively.
-
-For users evaluating Autopilot, the platform fits marketing teams wanting visual automation. It fits companies needing multi-channel customer journeys. It fits businesses segmenting based on behavior. It fits teams without technical resources wanting sophisticated automation. It fits organizations orchestrating cross-channel communication. Companies with simple email needs, very large contact databases, or preferring technical automation tools should consider Mailchimp, Customer.io, or HubSpot alongside Autopilot.
-
-Autopilot represents the visual marketing automation approach — recognizing that customer journey automation should be accessible to marketers without technical expertise. The platform's combination of visual workflow builder, multi-channel capabilities, and behavioral triggers serves marketing teams wanting sophisticated automation without developer dependencies. For marketing teams orchestrating complex customer journeys across channels without coding, Autopilot provides the platform that makes marketing automation accessible and powerful.`
+For a migration, compare the old and new audience counts at each step using a small group of test contacts. Look closely at people in a waiting period on the day of the switch. Starting everyone again risks sending the same introduction twice, while moving only new contacts can strand existing customers halfway through a sequence.`,
+  sources: [
+    { label: 'Autopilot website', url: 'https://ortto.com/autopilot/' },
+  ],
 }

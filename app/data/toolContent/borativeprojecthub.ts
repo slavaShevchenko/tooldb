@@ -1,19 +1,25 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const borativeprojecthubContent: ToolContent = {
-  overview: `Borative Project Hub is a dedicated project coordination platform from Power CM Software focused on managing project phases, dependencies, documents, and timelines in a centralized hub. Unlike general-purpose task managers, Borative Project Hub is designed specifically for projects with distinct phases, complex dependencies, and documentation requirements.
+  overview: `A project can have dozens of completed tasks and still be weeks away from a handover. Borative Project Hub organizes work around phases, the people responsible for them and the dependencies between them. The timeline is useful when progress on one piece of work sets the earliest possible start for another.
 
-The platform's core strength is phase-based project management. Rather than treating projects as flat lists of tasks, Borative Project Hub organizes work into phases with clear milestones, deliverables, and progression criteria. This structure mirrors how many real-world projects actually work — design phase, development phase, testing phase, launch phase — with specific requirements to move between phases.
+A phase gives a project manager somewhere to put the expected outcome, status, relevant documents and work needed to get there. This is a different level of detail from a developer’s list of fixes or a contractor’s work tickets. The person responsible for delivery needs to see which promise is at risk and who can change the plan.
 
-Dependency tracking addresses a critical pain point in project management. The platform visualizes dependencies between tasks and phases, making it clear which work items block others and where bottlenecks exist. Project managers can identify critical paths, understand the impact of delays, and make informed decisions about resource allocation and timeline adjustments.
+## Following a delay through the schedule
 
-Document organization integrates directly with project structure. Rather than storing project documents in separate folders disconnected from the work they support, Borative Project Hub links specifications, requirements, contracts, and other documents to specific phases, tasks, or milestones. Team members find relevant documentation in context with the work it informs.
+In an office move, furniture delivery depends on finishing the floor. Push the flooring date back and trace the effect on delivery, access and the installer’s booking. Attach the revised plan where the next contractor can identify it.
 
-Timeline views provide visual project planning with Gantt-style representations of phases, tasks, and dependencies. These timelines update automatically as tasks progress, giving project managers real-time visibility into project health and schedule adherence. Milestone tracking highlights key deliverables and decision points throughout the project lifecycle.
+There is an important distinction between an order that can be placed while the floor is being finished and a delivery that needs the room to be empty. Representing the whole order as blocked would delay work unnecessarily. Treat purchase approval and physical delivery as separate milestones, then check whether the sequence shown on the timeline matches the actual constraints.
 
-The platform serves project managers, team leads, and anyone coordinating multi-phase work with complex dependencies. It works particularly well for software development projects, construction projects, event planning, product launches, and other work with clear sequential phases and interdependencies.
+For each phase, agree on the evidence required to close it. A photo of the completed room may be enough for the project manager to arrange an inspection. The installation team might still need written acceptance before they can begin. Linking the relevant documents to the phase gives everyone a common reference when those decisions are made.
 
-Borative Project Hub's limitations center on collaboration depth and integration ecosystem. The platform focuses on project coordination rather than real-time collaboration, so teams needing extensive simultaneous editing or communication features may need complementary tools. The integration ecosystem is smaller than major project management platforms, which may require manual data transfer for teams using specialized tools.
+## Working alongside Borative Workspace OS
 
-For teams evaluating Borative Project Hub, the platform fits project managers struggling with flat task lists that don't reflect project reality. It fits teams managing complex dependencies where understanding critical paths matters. It fits organizations needing better document organization tied to project structure. Teams requiring sophisticated resource management, time tracking, or extensive integrations should consider more comprehensive project management platforms.`
+The publisher describes a connection with Workspace OS and lets existing Borative users sign in with their account. Project Hub is the natural place to examine the overall schedule. Workspace OS concentrates on the daily tasks, comments and conversations behind it. If you plan to use both, trace an edited deadline in each view before deciding where staff should make changes.
+
+A standalone board is often sufficient when the work consists of independent requests. The extra planning effort pays off when a delay crosses team boundaries or when a customer needs to understand exactly why the promised delivery date changed. For a first trial, reconstruct one completed project where a dependency was missed. See whether the timeline would have shown the problem while there was still time to act.`,
+  sources: [
+    { label: 'Borative Project Hub product details', url: 'https://www.borative.com/projecthub' },
+    { label: 'Borative Project Hub website', url: 'https://powercm-software.com' },
+  ],
 }

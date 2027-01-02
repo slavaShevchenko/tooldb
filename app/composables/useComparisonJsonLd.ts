@@ -5,6 +5,7 @@ export const useComparisonJsonLd = (
   comparison: ComparisonPage,
   comparisonTools: Tool[],
 ) => {
+  const published = new Date(comparison.date + ' UTC').toISOString().slice(0, 10)
   const jsonLd = {
     '@context': 'https://schema.org',
     // Article closes the GSC "article pages" gap for comparisons,
@@ -13,8 +14,8 @@ export const useComparisonJsonLd = (
     name: comparison.title,
     headline: comparison.title,
     description: comparison.description,
-    datePublished: comparison.date,
-    dateModified: comparison.date,
+    datePublished: published,
+    dateModified: comparison.updatedAt ?? published,
     author: {
       '@type': 'Organization',
       name: 'ToolDB',
@@ -25,11 +26,14 @@ export const useComparisonJsonLd = (
       name: comparison.title,
       numberOfItems: comparisonTools.length,
       itemListElement: comparisonTools.map((tool, index) => ({
-        '@type': 'SoftwareApplication',
+        '@type': 'ListItem',
         position: index + 1,
-        name: tool.name,
-        description: tool.description,
-        url: `https://tooldb.org/tools/${tool.slug}`,
+        item: {
+          '@type': 'SoftwareApplication',
+          name: tool.name,
+          description: tool.description,
+          url: `https://tooldb.org/tools/${tool.slug}`,
+        },
       })),
     },
   }

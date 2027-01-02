@@ -71,7 +71,7 @@ const publishedDate = computed(() =>
 
 .title {
   font-size: var(--font-size-md);
-  line-height: 1.3;
+  line-height: var(--line-height-heading);
 }
 
 .date {

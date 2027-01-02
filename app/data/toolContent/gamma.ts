@@ -1,15 +1,29 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const gammaContent: ToolContent = {
-  overview: `Gamma is an AI-powered presentation and document creation platform that helps individuals and teams produce professional content faster without the complexity of traditional presentation software. Instead of manually designing slides, adjusting layouts, or formatting documents, users can describe their ideas in natural language and let Gamma generate visually appealing presentations, documents, reports, proposals, and websites within minutes. The platform combines artificial intelligence with modern design principles, making it a popular choice for startups, marketers, consultants, educators, and business professionals.
+  overview: `Gamma builds presentations, documents and web pages around cards. A card can hold a short argument, a visual or a larger piece of content. That makes it useful for somebody turning rough notes into a first version to share with colleagues. It also creates a choice at the start. Will people read the result in a browser at their own pace, or will a speaker present it on a projector?
 
-One of Gamma's biggest advantages is its AI-first workflow. Users simply provide a prompt, upload existing content, or outline their ideas, and Gamma automatically creates structured presentations complete with layouts, typography, images, diagrams, and content blocks. Unlike conventional slide-based tools, Gamma uses flexible, responsive cards that adapt naturally to different screen sizes, providing a more modern reading and presentation experience.
+## Start with the argument
 
-Collaboration is another core strength of the platform. Teams can edit presentations together in real time, leave comments, share workspaces, manage permissions, and publish presentations through a simple web link without requiring recipients to download files or install additional software. This makes Gamma particularly useful for remote teams, client presentations, internal documentation, sales pitches, training materials, and knowledge sharing.
+Start with a decision and three supporting facts. Generate a short deck, then check whether the strongest evidence appears before the recommendation. Treat any extra numbers as claims to verify. If a colleague must finish the deck elsewhere, judge the exported file as well as the browser version.
 
-Beyond presentations, Gamma supports creating interactive documents, project proposals, onboarding guides, product documentation, marketing materials, and lightweight websites. The platform integrates with popular services and allows users to embed videos, charts, images, code snippets, Figma designs, spreadsheets, and other interactive content directly into their documents, creating richer and more engaging experiences than traditional presentation software.
+Gamma’s creation flow accepts a prompt, pasted notes or material from a file. Its agent can ask clarifying questions and prepare an outline before it builds the presentation. That outline is a good place to catch a weak argument. Rearranging three headings takes seconds. Rebuilding several illustrated slides after a reviewer points out the same problem takes much longer.
 
-Gamma also includes built-in analytics that help creators understand how audiences interact with shared presentations and documents. Users can monitor views, engagement, and reading activity, making it easier to evaluate how effectively their content communicates information and where improvements may be needed.
+For example, a shop owner asking for a second delivery van could begin with a list of missed delivery slots, the cost of renting a replacement and the expected weekly use. Ask for a short case for a decision, then inspect the outline. If the first two cards describe the history of the business, move the missed deliveries to the front. That is the part the person approving the expense needs to understand.
 
-Overall, Gamma is one of the most innovative AI presentation tools available today. By combining artificial intelligence, modern design, collaboration features, and interactive publishing into a single platform, Gamma enables users to create polished presentations and business documents significantly faster while maintaining a professional appearance. It is an excellent choice for anyone looking to streamline content creation, improve productivity, and deliver visually engaging presentations without spending hours on design and formatting.`
+## A browser page and a presentation have different limits
+
+A detailed explanation can work well when someone scrolls through a link over lunch. The same content can be difficult to read from the back of a meeting room. Preview the densest card at the width and height the audience will see. Give a chart enough space for its axis labels and move qualifications next to the figures they belong to.
+
+Images deserve their own review. A generated picture of a warehouse can illustrate an idea. A client seeing it in a proposal may assume it shows the company’s actual premises. Replace it with a real photograph when the distinction matters. Keep the underlying spreadsheet or report available for anyone who needs to verify a claim.
+
+## Where Gamma fits in a team
+
+It works well when the first obstacle is a blank page and several reviewers need to agree on a story quickly. An organization with a strict slide master, custom fonts and a large library of editable charts should try an export on the machine used for final production. Ask a colleague to replace one chart and change a heading.
+
+Include those revisions in the cost of the presentation. A fast first draft has limited value if the person finishing it has to rebuild every card before the meeting.`,
+  sources: [
+    { label: 'Gamma website', url: 'https://gamma.app' },
+    { label: 'Creating a presentation with Gamma', url: 'https://help.gamma.app/en/articles/15002203-how-do-i-create-with-agent-in-gamma' },
+  ],
 }

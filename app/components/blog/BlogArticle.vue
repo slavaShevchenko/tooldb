@@ -4,7 +4,10 @@
       :datetime="post.publishedAt"
       class="date"
     >
-      {{ publishedDate }}
+      Published {{ publishedDate }}
+    </time>
+    <time v-if="post.updatedAt !== post.publishedAt" :datetime="post.updatedAt" class="date">
+      Updated {{ post.updatedAt }}
     </time>
 
     <h1 class="title">
@@ -70,6 +73,7 @@ const { post, previousPost, nextPost } = defineProps<{
 
 const publishedDate = computed(() =>
   new Intl.DateTimeFormat('en', {
+    timeZone: 'UTC',
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -78,6 +82,10 @@ const publishedDate = computed(() =>
 </script>
 
 <style scoped lang="scss">
+.date + .date {
+  margin-left: var(--space-1);
+}
+
 .date {
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
@@ -85,7 +93,6 @@ const publishedDate = computed(() =>
 
 .title {
   margin-top: var(--space-0-5);
-  font-size: var(--font-size-3xl);
 }
 
 .blog__share-wrapper {
@@ -97,7 +104,7 @@ const publishedDate = computed(() =>
   margin-top: var(--space-1);
   color: var(--color-text-secondary);
   font-size: var(--font-size-lg);
-  line-height: 1.6;
+  line-height: var(--line-height-body);
 }
 
 .image {
@@ -109,7 +116,7 @@ const publishedDate = computed(() =>
 
 .content {
   margin-top: var(--space-2);
-  line-height: 1.8;
+  max-width: var(--text-measure);
 }
 
 .content p + p {
@@ -132,7 +139,7 @@ const publishedDate = computed(() =>
   color: var(--color-primary);
   font-family: var(--font-family-heading);
   font-size: var(--font-size-xl);
-  line-height: 1.4;
+  line-height: var(--line-height-compact);
   text-decoration: none;
 }
 .navigation-link span {
@@ -153,9 +160,6 @@ const publishedDate = computed(() =>
 @media (max-width: 991px) {
   .article {
     margin-bottom: var(--space-2);
-  }
-  .title {
-    font-size: var(--font-size-2xl);
   }
 }
 

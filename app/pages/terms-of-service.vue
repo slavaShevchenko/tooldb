@@ -164,6 +164,11 @@ definePageMeta({
   breadcrumb: 'Terms of Service',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Home', url: '/' },
+  { name: 'Terms of Service', url: '/terms-of-service' },
+])
+
 useSeo({
   title: termsSeo.title,
   description: termsSeo.description,
@@ -194,8 +199,7 @@ h2 {
 p {
   margin: 0;
 
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  line-height: var(--line-height-body);
 }
 
 p + p {

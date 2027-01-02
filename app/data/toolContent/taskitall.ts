@@ -1,19 +1,25 @@
 import type { ToolContent } from '~/types/toolContent'
 
 export const taskitallContent: ToolContent = {
-  overview: `Task it All is a Windows desktop task management application from Power CM Software designed for organizing daily tasks, team spaces, and follow-up items with native application performance. The platform addresses the need for fast, responsive task management without the overhead of web-based applications.
+  overview: `Task it All is a Windows desktop task manager with a route from personal lists to shared work. A person working alone can keep notes, dates, priorities, reminders and attachments next to individual tasks. A company can also create team spaces and assign work to colleagues, with comments and mentions for follow-up.
 
-As a native Windows application, Task it All delivers performance advantages over browser-based alternatives. The application launches instantly, responds immediately to interactions, and operates smoothly even with large task lists. For users who spend their workday on Windows desktops, this native experience eliminates the friction of browser tabs and web application loading times.
+The distinction matters in a small office. Someone may spend the morning answering private messages and the afternoon covering a colleague’s customer queue. A single undifferentiated list makes it easy to lose a promise to call somebody back among the many small jobs that only matter to the person who wrote them down.
 
-Daily task organization forms the platform's core functionality. Users capture tasks with priorities, due dates, categories, and notes, then organize them into actionable daily lists. The interface focuses on quick capture and clear organization rather than complex project management features, making it suitable for personal productivity and lightweight team coordination.
+## What belongs on the shared board?
 
-Team spaces extend the platform beyond individual task management. Users create dedicated spaces for team projects or shared responsibilities, allowing task assignment, status tracking, and collaborative organization. These spaces maintain the simplicity of the personal task interface while enabling basic team coordination.
+Consider the work behind replacing a faulty piece of equipment. One person obtains a quote, another approves it and a technician arranges access to the site. Put the quote on the shared task, use subtasks for the steps, and record the agreed appointment in a highlighted comment. A colleague taking over can then see both the document and the decision made about it.
 
-Follow-up tracking addresses a common productivity challenge — items that need attention but aren't immediate tasks. The platform provides dedicated tracking for follow-ups, waiting items, and pending responses, preventing these items from getting lost in general task lists or forgotten entirely.
+A reminder to ask the technician a question can stay personal. If the answer means the appointment needs to move, it belongs on the shared record. Task it All also offers real-time chat. It is useful for finding someone quickly, while the task is a better home for the answer that changes the plan.
 
-The Windows-native approach means Task it All integrates naturally with the Windows ecosystem. The application can run at startup, provide system notifications, and operate alongside other desktop applications without browser resource consumption. For users who prefer desktop applications over web services, this approach aligns with their workflow preferences.
+Start the day with a personal errand, a team deadline and a question you cannot answer until somebody replies. An effective daily list keeps that last item visible without treating it as something you can finish right now.
 
-Task it All's limitations are primarily around platform availability and advanced features. As a Windows-only application, it doesn't serve Mac, Linux, or mobile users. The platform focuses on task management rather than full project management, so teams needing Gantt charts, resource allocation, or sophisticated reporting should look elsewhere.
+## Choosing a desktop workflow
 
-For users evaluating Task it All, the platform fits Windows users wanting fast, responsive task management without browser overhead. It fits individuals and small teams needing straightforward task organization without complex project management features. It fits professionals who prefer desktop applications and want native Windows integration. Mac users, mobile-first workers, and teams needing advanced project management should consider cross-platform alternatives.`
+The publisher describes a local-first desktop experience and cloud collaboration. Those terms leave some practical questions for a team working across several machines. Make a change on the computer you use in the field, reconnect at the office and check when a colleague can see it. Establish how local notes are backed up and what happens if a device needs replacement.
+
+The published plans distinguish Solo, Teams and Team Plus. Compare them on shared access, audit history and any specific add-ons you expect to need. A small operation may only need assignments and comments. An office that routinely reconstructs who changed an instruction should ask for a demonstration of the history available on the quoted plan. If much of the team works outside Windows, confirm a usable way for those colleagues to participate before reorganizing the daily queue.`,
+  sources: [
+    { label: 'Task it All product details', url: 'https://powercm-software.com/taskitall' },
+    { label: 'Task it All website', url: 'https://powercm-software.com' },
+  ],
 }

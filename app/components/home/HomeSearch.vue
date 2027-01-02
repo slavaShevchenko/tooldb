@@ -15,13 +15,10 @@
 
         <BaseInput
           v-model="search"
-          placeholder="Search tools..."
+          placeholder="Search by name, e.g. Notion"
+          aria-label="Search by product or category name"
           variant="transparent"
         />
-
-        <!-- <BaseButton>
-          Search
-        </BaseButton> -->
       </div>
 
       <div
@@ -193,7 +190,7 @@
           </div>
 
           <div class="empty-description">
-            Try searching with a different keyword.
+            Try part of a product or category name.
           </div>
         </div>
       </div>
